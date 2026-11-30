@@ -6,11 +6,22 @@
   <meta name="theme-color" content="#061321">
   <meta name="color-scheme" content="light">
   <meta name="description" content="Fortelis Capital — Securitização, crédito e estruturação financeira para empresas, investidores e parceiros.">
-  <meta name="robots" content="index,follow">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://forteliscapital.com/">
+  <meta name="author" content="Fortelis Capital">
+  <meta name="format-detection" content="telephone=no">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Fortelis Capital">
+  <meta property="og:url" content="https://forteliscapital.com/">
   <meta property="og:title" content="Fortelis Capital">
   <meta property="og:description" content="Capital com estrutura. Crescimento com estratégia.">
-  <meta property="og:image" content="fortelis-mark.webp">
+  <meta property="og:image" content="https://forteliscapital.com/fortelis-mark.webp">
+  <meta property="og:image:alt" content="Fortelis Capital">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Fortelis Capital">
+  <meta name="twitter:description" content="Securitização, crédito e estruturação financeira com análise, clareza e visão de longo prazo.">
+  <meta name="twitter:image" content="https://forteliscapital.com/fortelis-mark.webp">
   <title>Fortelis Capital | Securitização • Crédito • Estruturação Financeira</title>
   <link rel="icon" type="image/png" href="favicon.webp">
   <link rel="manifest" href="manifest.webmanifest">
@@ -521,9 +532,136 @@
       *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
       .reveal{opacity:1;transform:none}
     }
+  
+    ::selection{background:rgba(202,164,95,.28);color:var(--navy-950)}
+    :focus-visible{outline:2px solid var(--gold-500);outline-offset:4px}
+    .skip-link{
+      position:fixed;left:16px;top:12px;z-index:9999;transform:translateY(-150%);
+      background:#fff;color:var(--navy-950);padding:10px 14px;border-radius:10px;font-size:12px;font-weight:800;
+      box-shadow:0 10px 30px rgba(0,0,0,.18);transition:.2s
+    }
+    .skip-link:focus{transform:none}
+    .announcement{background:linear-gradient(90deg,#020b14,#061321 52%,#020b14)}
+    .announcement .container:after{content:"";width:42px;height:1px;background:linear-gradient(90deg,transparent,var(--gold-500))}
+    header{isolation:isolate}
+    .brand-mark{transition:.25s var(--ease)}
+    .brand:hover .brand-mark{transform:translateY(-1px);border-color:rgba(202,164,95,.55)}
+    .hero{min-height:min(820px,calc(100vh - 116px));display:flex;align-items:center}
+    .hero-copy{position:relative}
+    .hero-copy:after{
+      content:"";position:absolute;left:-45px;top:-35px;width:90px;height:90px;border-left:1px solid rgba(202,164,95,.16);
+      border-top:1px solid rgba(202,164,95,.16);pointer-events:none
+    }
+    .hero-brand{transform:perspective(1200px) rotateY(-1.4deg);transition:.5s var(--ease)}
+    .hero-brand:hover{transform:perspective(1200px) rotateY(0deg) translateY(-3px)}
+    .brand-seal{box-shadow:inset 0 0 0 6px rgba(255,255,255,.012)}
+    .authority-strip{position:relative;z-index:3}
+    .authority{transition:.2s var(--ease)}
+    .authority:hover{background:#fbfaf7}
+    .authority-icon{transition:.25s var(--ease)}
+    .authority:hover .authority-icon{background:var(--navy-900);color:var(--gold-300);transform:translateY(-2px)}
+    .section-head{position:relative}
+    .section-head:after{
+      content:"";display:block;width:54px;height:2px;margin-top:24px;
+      background:linear-gradient(90deg,var(--gold-500),transparent)
+    }
+    .section-head h2{max-width:760px}
+    .pillar,.segment,.governance-card{transition:.24s var(--ease)}
+    .pillar:hover,.segment:hover,.governance-card:hover{
+      transform:translateY(-4px);border-color:#d9cdb9;box-shadow:0 18px 45px rgba(3,16,29,.065)
+    }
+    .positioning{
+      padding:0;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)
+    }
+    .positioning-grid{
+      display:grid;grid-template-columns:1.1fr repeat(3,.63fr);align-items:stretch
+    }
+    .positioning-intro{
+      padding:44px 42px 44px 0;display:flex;flex-direction:column;justify-content:center
+    }
+    .positioning-intro small{
+      color:#9a783d;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase
+    }
+    .positioning-intro strong{
+      margin-top:12px;color:var(--navy-900);font-family:"Playfair Display",Georgia,serif;
+      font-size:27px;font-weight:500;line-height:1.24
+    }
+    .positioning-card{
+      min-height:170px;padding:34px 26px;border-left:1px solid var(--line);
+      display:flex;flex-direction:column;justify-content:center;background:rgba(255,255,255,.42)
+    }
+    .positioning-card b{color:var(--navy-900);font-size:13px;margin-bottom:7px}
+    .positioning-card span{color:var(--muted);font-size:12px;line-height:1.55}
+    .positioning-card i{
+      width:8px;height:8px;border-radius:50%;background:var(--gold-500);margin-bottom:18px;
+      box-shadow:0 0 0 6px rgba(202,164,95,.10)
+    }
+    .solutions-layout{gap:36px}
+    .solution-stage{border:1px solid rgba(255,255,255,.06)}
+    .capital-flow{box-shadow:0 24px 70px rgba(6,19,33,.07)}
+    .process-card{position:relative;overflow:hidden}
+    .process-card:after{
+      content:"";position:absolute;width:100px;height:100px;border-radius:50%;right:-50px;bottom:-50px;
+      background:radial-gradient(circle,rgba(202,164,95,.13),transparent 70%)
+    }
+    .insights{position:relative;overflow:hidden}
+    .insights:after{
+      content:"FORTELIS";position:absolute;right:-20px;bottom:-36px;
+      font-family:"Playfair Display",Georgia,serif;font-size:150px;letter-spacing:.08em;
+      color:rgba(255,255,255,.018);pointer-events:none
+    }
+    .faq-question{transition:.2s}
+    .faq-question:hover{color:#8c692f}
+    .contact{position:relative;overflow:hidden}
+    .contact:before{
+      content:"";position:absolute;left:-150px;bottom:-180px;width:440px;height:440px;border-radius:50%;
+      background:radial-gradient(circle,rgba(202,164,95,.09),transparent 68%);pointer-events:none
+    }
+    .form{position:relative;z-index:2}
+    .form:before{
+      content:"Atendimento institucional";display:block;margin-bottom:20px;padding-bottom:15px;
+      border-bottom:1px solid var(--line);color:var(--navy-900);font-size:11px;
+      letter-spacing:.13em;text-transform:uppercase;font-weight:800
+    }
+    .form-note{background:#f8f6f1;border-radius:10px;padding:10px 12px}
+    .footer-brand-top img{filter:drop-shadow(0 6px 13px rgba(0,0,0,.25))}
+    .footer-links a{transition:.2s}
+    .footer-links a:hover{transform:translateX(2px);color:var(--gold-300)}
+    .legal-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:16px;font-size:11px}
+    .legal-links a{color:#b2bfca}
+    .legal-links a:hover{color:#fff}
+    @media(max-width:1020px){
+      .positioning-grid{grid-template-columns:1fr 1fr}
+      .positioning-intro{grid-column:1/-1;padding:38px 0}
+      .positioning-card{border-top:1px solid var(--line)}
+      .positioning-card:nth-child(2),.positioning-card:nth-child(4){border-left:0}
+      .hero{min-height:auto}
+      .hero-brand{transform:none}
+    }
+    @media(max-width:680px){
+      .hero-copy:after{display:none}
+      .positioning-grid{grid-template-columns:1fr}
+      .positioning-intro{padding:34px 0}
+      .positioning-card{border-left:0;padding:26px 0;min-height:auto;background:transparent}
+      .positioning-card+ .positioning-card{border-top:1px solid var(--line)}
+      .announcement .container:after{display:none}
+    }
+
   </style>
+<script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"Fortelis Capital",
+    "url":"https://forteliscapital.com/",
+    "logo":"https://forteliscapital.com/fortelis-mark.webp",
+    "sameAs":["https://instagram.com/forteliscapital"],
+    "description":"Securitização, crédito e estruturação financeira para empresas, investidores e parceiros."
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <div class="announcement">
     <div class="container">
       <div><strong>FORTELIS CAPITAL</strong> · Segurança · Estratégia · Solidez</div>
@@ -555,7 +693,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="conteudo">
     <section class="hero" id="inicio">
       <div class="hero-orbit"></div>
       <div class="container hero-grid">
@@ -608,6 +746,28 @@
         </div>
       </div>
     </div>
+
+
+    <section class="positioning" aria-label="Posicionamento Fortelis">
+      <div class="container positioning-grid">
+        <div class="positioning-intro">
+          <small>Nosso posicionamento</small>
+          <strong>Capital exige mais do que velocidade. Exige leitura, estrutura e responsabilidade.</strong>
+        </div>
+        <div class="positioning-card">
+          <i></i><b>Leitura da operação</b>
+          <span>Entendimento da finalidade, do fluxo e dos ativos envolvidos antes de qualquer proposta.</span>
+        </div>
+        <div class="positioning-card">
+          <i></i><b>Estrutura adequada</b>
+          <span>Alternativas construídas de acordo com a realidade da empresa e os critérios da operação.</span>
+        </div>
+        <div class="positioning-card">
+          <i></i><b>Relação institucional</b>
+          <span>Comunicação clara, disciplina na análise e visão de longo prazo em cada relacionamento.</span>
+        </div>
+      </div>
+    </section>
 
     <section class="institutional" id="institucional">
       <div class="container">
@@ -838,7 +998,7 @@
           </div>
           <div class="faq-item">
             <button class="faq-question"><span>Como iniciar uma conversa?</span><span>+</span></button>
-            <div class="faq-answer"><p>Você pode preencher o formulário abaixo ou falar com a Fortelis pelo Instagram oficial @forteliscapital. Quando os demais canais corporativos forem definidos, eles poderão ser incorporados ao site.</p></div>
+            <div class="faq-answer"><p>Você pode preencher o formulário abaixo ou falar com a Fortelis pelo Instagram oficial @forteliscapital. O canal público confirmado no site é o Instagram oficial @forteliscapital.</p></div>
           </div>
         </div>
       </div>
@@ -850,8 +1010,8 @@
           <div class="eyebrow">Apresente sua operação</div>
           <h2>Comece com as informações essenciais.</h2>
           <p>
-            Organize os dados iniciais e siga para o canal oficial da Fortelis. O formulário desta versão
-            não envia nem armazena informações em servidor.
+            Organize os dados essenciais da operação e siga para o canal oficial da Fortelis.
+            As informações são processadas localmente no navegador e não ficam armazenadas neste site.
           </p>
           <div class="contact-list">
             <div class="contact-row"><b>Instagram oficial</b><a href="https://instagram.com/forteliscapital" target="_blank" rel="noopener">@forteliscapital</a></div>
@@ -862,9 +1022,9 @@
 
         <form class="form reveal" id="leadForm">
           <div class="form-grid">
-            <div class="field"><label for="nome">Nome</label><input id="nome" required placeholder="Seu nome"></div>
-            <div class="field"><label for="empresa">Empresa</label><input id="empresa" required placeholder="Nome da empresa"></div>
-            <div class="field"><label for="telefone">Telefone / WhatsApp</label><input id="telefone" placeholder="(11) 99999-9999"></div>
+            <div class="field"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" required placeholder="Seu nome"></div>
+            <div class="field"><label for="empresa">Empresa</label><input id="empresa" name="empresa" autocomplete="organization" required placeholder="Nome da empresa"></div>
+            <div class="field"><label for="telefone">Telefone / WhatsApp</label><input id="telefone" name="telefone" autocomplete="tel" inputmode="tel" placeholder="(11) 99999-9999"></div>
             <div class="field">
               <label for="interesse">Interesse</label>
               <select id="interesse">
@@ -877,11 +1037,11 @@
                 <option>Outro</option>
               </select>
             </div>
-            <div class="field full"><label for="valor">Valor aproximado da operação</label><input id="valor" placeholder="Ex.: R$ 500.000"></div>
-            <div class="field full"><label for="mensagem">Resumo da necessidade</label><textarea id="mensagem" placeholder="Explique brevemente a finalidade, o fluxo ou o recebível envolvido."></textarea></div>
+            <div class="field full"><label for="valor">Valor aproximado da operação</label><input id="valor" name="valor" inputmode="decimal" placeholder="Ex.: R$ 500.000"></div>
+            <div class="field full"><label for="mensagem">Resumo da necessidade</label><textarea id="mensagem" name="mensagem" placeholder="Explique brevemente a finalidade, o fluxo ou o recebível envolvido."></textarea></div>
           </div>
-          <div class="form-actions"><button class="btn btn-dark" type="submit">Continuar pelo Instagram →</button></div>
-          <div class="form-note">Ao continuar, o resumo será copiado para facilitar o contato. Nenhum dado é enviado ou armazenado por este site nesta versão.</div>
+          <div class="form-actions"><button class="btn btn-dark" type="submit">Copiar resumo e falar no Instagram →</button></div>
+          <div class="form-note">Ao continuar, o resumo é copiado localmente para facilitar seu contato com o perfil oficial @forteliscapital. Nenhum dado é armazenado neste site.</div>
         </form>
       </div>
     </section>
@@ -894,6 +1054,10 @@
           <div class="footer-brand-top"><img src="fortelis-mark.webp" alt=""><strong>FORTELIS CAPITAL</strong></div>
           <p>Securitização · Crédito · Estruturação Financeira</p>
           <p>Capital com estrutura. Crescimento com estratégia.</p>
+          <div class="legal-links">
+            <a href="privacidade.html">Privacidade</a>
+            <a href="termos.html">Termos de uso</a>
+          </div>
         </div>
         <div>
           <div class="footer-title">Institucional</div>
