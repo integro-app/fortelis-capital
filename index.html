@@ -3,13 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#061321">
+  <meta name="theme-color" content="#03101d">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="Fortelis Capital — Securitização, crédito e estruturação financeira para empresas, investidores e parceiros.">
+  <meta name="description" content="Fortelis Capital — securitização, crédito e estruturação financeira para empresas, recebíveis, parceiros e operações estruturadas.">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <link rel="canonical" href="https://forteliscapital.com/">
   <meta name="author" content="Fortelis Capital">
   <meta name="format-detection" content="telephone=no">
+
+  <link rel="canonical" href="https://forteliscapital.com/">
+  <link rel="icon" type="image/webp" href="favicon.webp">
+  <link rel="manifest" href="manifest.webmanifest">
+
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Fortelis Capital">
@@ -18,654 +22,21 @@
   <meta property="og:description" content="Capital com estrutura. Crescimento com estratégia.">
   <meta property="og:image" content="https://forteliscapital.com/fortelis-mark.webp">
   <meta property="og:image:alt" content="Fortelis Capital">
+
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Fortelis Capital">
   <meta name="twitter:description" content="Securitização, crédito e estruturação financeira com análise, clareza e visão de longo prazo.">
   <meta name="twitter:image" content="https://forteliscapital.com/fortelis-mark.webp">
-  <title>Fortelis Capital | Securitização • Crédito • Estruturação Financeira</title>
-  <link rel="icon" type="image/webp" href="favicon.webp">
-  <link rel="manifest" href="manifest.webmanifest">
+
+  <title>Fortelis Capital | Securitização, Crédito e Estruturação Financeira</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-  <style>
-    :root{
-      --navy-950:#03101d;
-      --navy-900:#061321;
-      --navy-850:#081a2d;
-      --navy-800:#0b223b;
-      --navy-700:#123a61;
-      --gold-600:#b9914e;
-      --gold-500:#caa45f;
-      --gold-400:#ddbf81;
-      --gold-300:#ecd8ad;
-      --sand-100:#f6f2e9;
-      --paper:#fbfaf7;
-      --white:#fff;
-      --text:#142033;
-      --muted:#6f7885;
-      --muted-dark:#9daebe;
-      --line:#e6e2da;
-      --line-dark:rgba(255,255,255,.10);
-      --shadow:0 24px 80px rgba(3,16,29,.12);
-      --shadow-dark:0 30px 100px rgba(0,0,0,.32);
-      --container:1200px;
-      --radius-xl:32px;
-      --radius-lg:24px;
-      --radius-md:18px;
-      --ease:cubic-bezier(.2,.7,.2,1);
-    }
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fortelis.css">
 
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{
-      margin:0;
-      color:var(--text);
-      background:#fff;
-      font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-      line-height:1.6;
-      -webkit-font-smoothing:antialiased;
-      text-rendering:optimizeLegibility;
-    }
-    body.menu-open{overflow:hidden}
-    a{color:inherit;text-decoration:none}
-    img{display:block;max-width:100%}
-    button,input,textarea,select{font:inherit}
-    button{cursor:pointer}
-    .container{width:min(var(--container),calc(100% - 44px));margin:0 auto}
-    .serif{font-family:"Playfair Display",Georgia,serif}
-    .eyebrow{
-      display:inline-flex;align-items:center;gap:10px;
-      color:var(--gold-500);font-size:11px;line-height:1;
-      letter-spacing:.18em;text-transform:uppercase;font-weight:700;
-    }
-    .eyebrow:before{content:"";width:30px;height:1px;background:currentColor}
-
-    .announcement{
-      background:var(--navy-950);
-      color:#b7c3cf;
-      border-bottom:1px solid rgba(255,255,255,.06);
-      font-size:11px;
-      letter-spacing:.04em;
-    }
-    .announcement .container{
-      min-height:36px;display:flex;align-items:center;justify-content:space-between;gap:18px;
-    }
-    .announcement strong{color:#fff;letter-spacing:.1em}
-    .announcement a{color:#e5edf4}
-    .announcement a:hover{color:var(--gold-400)}
-
-    header{
-      position:sticky;top:0;z-index:80;
-      background:rgba(6,19,33,.92);
-      backdrop-filter:blur(18px);
-      border-bottom:1px solid rgba(255,255,255,.07);
-      transition:.25s;
-    }
-    header.scrolled{box-shadow:0 10px 35px rgba(0,0,0,.14)}
-    .nav{
-      min-height:80px;
-      display:flex;align-items:center;justify-content:space-between;gap:28px;
-    }
-    .brand{display:flex;align-items:center;gap:12px;color:#fff}
-    .brand-mark{
-      width:42px;height:42px;border:1px solid rgba(202,164,95,.24);
-      border-radius:11px;padding:5px;background:rgba(255,255,255,.035);overflow:hidden;
-    }
-    .brand-mark img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 5px 10px rgba(0,0,0,.25))}
-    .brand-copy{line-height:1}
-    .brand-copy b{display:block;font-size:14px;letter-spacing:.14em}
-    .brand-copy span{display:block;margin-top:6px;color:#aab9c8;font-size:8px;letter-spacing:.32em}
-    .nav-links{display:flex;align-items:center;gap:29px;color:#d7e0e9;font-size:13px}
-    .nav-links>a:not(.nav-cta){position:relative;padding:30px 0}
-    .nav-links>a:not(.nav-cta):after{
-      content:"";position:absolute;left:0;right:100%;bottom:22px;height:1px;background:var(--gold-500);
-      transition:right .25s var(--ease);
-    }
-    .nav-links>a:not(.nav-cta):hover:after{right:0}
-    .nav-links a:hover{color:#fff}
-    .nav-cta{
-      min-height:42px;padding:0 17px;border-radius:999px;
-      border:1px solid rgba(202,164,95,.72);
-      display:inline-flex;align-items:center;justify-content:center;
-      background:rgba(202,164,95,.06);font-weight:700;color:#fff!important;
-      transition:.2s;
-    }
-    .nav-cta:hover{background:var(--gold-500);color:var(--navy-950)!important}
-    .menu-btn{display:none;border:0;background:transparent;color:#fff;font-size:25px;padding:8px}
-
-    .hero{
-      position:relative;overflow:hidden;color:#fff;background:
-        radial-gradient(circle at 83% 18%,rgba(202,164,95,.15),transparent 29%),
-        radial-gradient(circle at 16% 16%,rgba(35,91,143,.18),transparent 31%),
-        linear-gradient(135deg,#04101d 0%,#071a2e 50%,#08182a 100%);
-    }
-    .hero:before{
-      content:"";position:absolute;inset:0;pointer-events:none;opacity:.15;
-      background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),
-                       linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
-      background-size:72px 72px;
-      mask-image:linear-gradient(to bottom,#000,transparent 88%);
-    }
-    .hero-orbit{
-      position:absolute;right:-260px;top:-285px;width:760px;height:760px;border-radius:50%;
-      border:1px solid rgba(202,164,95,.12);
-      box-shadow:0 0 0 90px rgba(202,164,95,.017),0 0 0 180px rgba(202,164,95,.011);
-    }
-    .hero-grid{
-      min-height:730px;position:relative;z-index:2;
-      display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:78px;padding:82px 0;
-    }
-    .hero h1{
-      margin:20px 0 24px;max-width:800px;
-      font-family:"Playfair Display",Georgia,serif;
-      font-size:clamp(54px,6.2vw,82px);font-weight:500;line-height:1.01;letter-spacing:-.04em;
-    }
-    .hero h1 em{font-style:normal;color:var(--gold-300)}
-    .hero-copy>p{max-width:660px;margin:0 0 34px;color:#c6d1dc;font-size:18px;line-height:1.74}
-    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
-    .btn{
-      min-height:49px;padding:0 20px;border-radius:999px;
-      display:inline-flex;align-items:center;justify-content:center;gap:9px;
-      border:1px solid transparent;font-size:13px;font-weight:700;transition:.22s var(--ease);
-    }
-    .btn-primary{background:var(--gold-500);color:var(--navy-950)}
-    .btn-primary:hover{background:#d6b36d;transform:translateY(-2px)}
-    .btn-ghost{color:#fff;border-color:rgba(255,255,255,.20);background:rgba(255,255,255,.025)}
-    .btn-ghost:hover{background:rgba(255,255,255,.08)}
-    .hero-trust{
-      margin-top:43px;padding-top:26px;border-top:1px solid rgba(255,255,255,.11);
-      display:flex;gap:28px;flex-wrap:wrap;color:#a5b5c4;font-size:12px;
-    }
-    .trust-point{display:flex;align-items:center;gap:8px}
-    .trust-point i{width:7px;height:7px;border-radius:50%;background:var(--gold-500);box-shadow:0 0 0 4px rgba(202,164,95,.08)}
-
-    .hero-brand{
-      min-height:505px;position:relative;display:grid;place-items:center;text-align:center;
-      border-radius:38px;padding:52px;overflow:hidden;
-      background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.018));
-      border:1px solid rgba(255,255,255,.10);box-shadow:var(--shadow-dark);
-    }
-    .hero-brand:before{
-      content:"";position:absolute;inset:15px;border-radius:29px;border:1px solid rgba(202,164,95,.17);
-    }
-    .hero-brand:after{
-      content:"";position:absolute;width:330px;height:330px;border-radius:50%;
-      background:radial-gradient(circle,rgba(202,164,95,.17),transparent 66%);filter:blur(4px);
-    }
-    .brand-lockup{position:relative;z-index:2}
-    .brand-lockup img{width:min(305px,70vw);margin:auto;filter:drop-shadow(0 24px 35px rgba(0,0,0,.30))}
-    .brand-lockup h2{
-      margin:24px 0 5px;font-family:"Playfair Display",Georgia,serif;
-      font-size:29px;font-weight:500;letter-spacing:.08em;
-    }
-    .brand-lockup p{margin:0;color:var(--gold-300);font-size:9px;letter-spacing:.35em}
-    .brand-seal{
-      position:absolute;right:26px;bottom:24px;width:84px;height:84px;border-radius:50%;
-      border:1px solid rgba(202,164,95,.22);display:grid;place-items:center;color:#d7bf8e;
-      font-size:8px;letter-spacing:.14em;line-height:1.45;text-transform:uppercase;text-align:center;
-      background:rgba(3,16,29,.35);backdrop-filter:blur(8px);
-    }
-
-    .authority-strip{background:#fff;border-bottom:1px solid var(--line)}
-    .authority-grid{min-height:102px;display:grid;grid-template-columns:repeat(4,1fr);align-items:center}
-    .authority{
-      min-height:62px;padding:18px 24px;border-right:1px solid var(--line);display:flex;align-items:center;gap:13px;
-    }
-    .authority:first-child{padding-left:0}
-    .authority:last-child{padding-right:0;border-right:0}
-    .authority-icon{
-      flex:0 0 auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
-      background:var(--sand-100);color:#86652f;font-weight:800;font-size:12px;
-    }
-    .authority b{display:block;color:var(--navy-900);font-size:13px;margin-bottom:2px}
-    .authority span{display:block;color:var(--muted);font-size:11px;line-height:1.4}
-
-    section{padding:106px 0}
-    .section-head{max-width:790px;margin-bottom:50px}
-    .section-head h2{
-      margin:14px 0 17px;color:var(--navy-900);
-      font-family:"Playfair Display",Georgia,serif;font-size:clamp(40px,4.4vw,58px);
-      font-weight:500;line-height:1.06;letter-spacing:-.032em;
-    }
-    .section-head p{max-width:720px;margin:0;color:var(--muted);font-size:17px;line-height:1.7}
-
-    .institutional{background:var(--paper)}
-    .institutional-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:58px;align-items:start}
-    .manifest{
-      position:sticky;top:112px;padding:40px;border-radius:var(--radius-xl);color:#fff;overflow:hidden;
-      background:linear-gradient(145deg,#071526,#0b2847);box-shadow:var(--shadow);
-    }
-    .manifest:before{
-      content:"";position:absolute;right:-110px;bottom:-110px;width:270px;height:270px;border-radius:50%;
-      border:1px solid rgba(202,164,95,.20);box-shadow:0 0 0 60px rgba(202,164,95,.018);
-    }
-    .manifest small{display:block;color:var(--gold-300);font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
-    .manifest blockquote{
-      margin:22px 0 27px;font-family:"Playfair Display",Georgia,serif;
-      font-size:31px;line-height:1.34;font-weight:500;
-    }
-    .manifest p{position:relative;z-index:2;margin:0;color:#aab9c8;font-size:13px}
-    .institutional-copy h3{margin:0 0 12px;color:var(--navy-900);font-size:26px}
-    .institutional-copy>p{margin-bottom:25px;color:var(--muted);font-size:16px}
-    .pillars{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
-    .pillar{
-      min-height:132px;padding:22px;border:1px solid var(--line);border-radius:18px;background:#fff;
-    }
-    .pillar b{display:block;color:var(--navy-900);font-size:14px;margin-bottom:7px}
-    .pillar span{color:var(--muted);font-size:13px;line-height:1.55}
-
-    .solutions-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:32px;align-items:start}
-    .solution-nav{
-      position:sticky;top:112px;border:1px solid var(--line);border-radius:22px;padding:10px;background:var(--paper);
-    }
-    .solution-tab{
-      width:100%;border:0;background:transparent;text-align:left;padding:17px 18px;border-radius:14px;
-      display:flex;align-items:center;justify-content:space-between;gap:14px;color:#596373;transition:.18s;
-    }
-    .solution-tab span{font-size:13px;font-weight:700}
-    .solution-tab small{font-size:10px;color:#9a7b46}
-    .solution-tab:hover{background:#fff;color:var(--navy-900)}
-    .solution-tab.active{background:var(--navy-900);color:#fff;box-shadow:0 12px 28px rgba(6,19,33,.15)}
-    .solution-tab.active small{color:var(--gold-300)}
-    .solution-stage{
-      position:relative;min-height:545px;border-radius:30px;padding:46px;overflow:hidden;color:#fff;
-      background:
-        radial-gradient(circle at 95% 10%,rgba(202,164,95,.20),transparent 32%),
-        linear-gradient(135deg,#071526,#0b2847);box-shadow:var(--shadow);
-    }
-    .solution-stage:after{
-      content:"";position:absolute;right:-100px;bottom:-115px;width:350px;height:350px;border-radius:50%;
-      border:1px solid rgba(202,164,95,.14);box-shadow:0 0 0 70px rgba(202,164,95,.018);
-    }
-    .solution-kicker{color:var(--gold-300);font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
-    .solution-stage h3{
-      margin:18px 0 18px;max-width:640px;font-family:"Playfair Display",Georgia,serif;
-      font-size:clamp(34px,4vw,49px);font-weight:500;line-height:1.08;letter-spacing:-.025em;
-    }
-    .solution-stage>p{max-width:660px;color:#b7c5d2;font-size:16px}
-    .solution-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:34px 0}
-    .solution-point{
-      min-height:88px;padding:17px 18px;border:1px solid rgba(255,255,255,.11);border-radius:15px;background:rgba(255,255,255,.025)
-    }
-    .solution-point b{display:block;font-size:12px;margin-bottom:4px}
-    .solution-point span{display:block;color:#9fb0bf;font-size:12px}
-    .solution-action{position:relative;z-index:2;display:inline-flex}
-
-    .capital-map{
-      background:var(--sand-100);
-    }
-    .map-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
-    .capital-flow{
-      background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:0 18px 55px rgba(6,19,33,.05)
-    }
-    .flow-row{
-      position:relative;display:grid;grid-template-columns:56px 1fr;gap:18px;padding:22px 0;
-      border-bottom:1px solid var(--line);
-    }
-    .flow-row:last-child{border-bottom:0}
-    .flow-row:not(:last-child):after{
-      content:"↓";position:absolute;left:21px;bottom:-12px;width:24px;height:24px;border-radius:50%;
-      display:grid;place-items:center;background:#fff;color:#9a783d;font-size:12px;z-index:2;
-    }
-    .flow-num{
-      width:52px;height:52px;border-radius:15px;display:grid;place-items:center;
-      background:var(--navy-900);color:var(--gold-300);font-size:11px;font-weight:800;
-    }
-    .flow-row h3{margin:2px 0 5px;color:var(--navy-900);font-size:17px}
-    .flow-row p{margin:0;color:var(--muted);font-size:13px}
-    .capital-copy h2{
-      margin:15px 0 18px;font-family:"Playfair Display",Georgia,serif;
-      color:var(--navy-900);font-size:clamp(38px,4vw,54px);font-weight:500;line-height:1.08;
-    }
-    .capital-copy>p{color:var(--muted);font-size:16px}
-    .mini-list{margin-top:28px;display:grid;gap:12px}
-    .mini-list div{display:flex;gap:10px;align-items:flex-start;color:#465165;font-size:13px}
-    .mini-list i{margin-top:7px;width:7px;height:7px;border-radius:50%;background:var(--gold-500);flex:0 0 auto}
-
-    .process{background:var(--navy-900);color:#fff}
-    .process .section-head h2{color:#fff}
-    .process .section-head p{color:#b4c2ce}
-    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-    .process-card{
-      min-height:250px;padding:27px;border:1px solid rgba(255,255,255,.11);border-radius:20px;background:rgba(255,255,255,.025);
-      transition:.22s;
-    }
-    .process-card:hover{transform:translateY(-4px);background:rgba(255,255,255,.045)}
-    .process-num{
-      width:40px;height:40px;border:1px solid rgba(202,164,95,.62);border-radius:50%;
-      display:grid;place-items:center;color:var(--gold-300);font-size:11px;margin-bottom:32px;
-    }
-    .process-card h3{margin:0 0 10px;font-size:19px}
-    .process-card p{margin:0;color:#9faebe;font-size:13px;line-height:1.6}
-
-    .segments-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-    .segment{
-      min-height:235px;padding:28px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(155deg,#f8f5ee 0%,#fff 74%);
-    }
-    .segment small{color:#9a783d;font-size:10px;letter-spacing:.15em;text-transform:uppercase;font-weight:800}
-    .segment h3{margin:14px 0 10px;font-family:"Playfair Display",Georgia,serif;color:var(--navy-900);font-size:25px;font-weight:500}
-    .segment p{margin:0;color:var(--muted);font-size:13px}
-
-    .governance{background:var(--paper)}
-    .governance-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
-    .governance-copy h2{
-      margin:15px 0 18px;color:var(--navy-900);font-family:"Playfair Display",Georgia,serif;
-      font-size:clamp(39px,4vw,55px);font-weight:500;line-height:1.08;
-    }
-    .governance-copy>p{color:var(--muted)}
-    .governance-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-    .governance-card{
-      min-height:165px;padding:22px;border-radius:18px;border:1px solid var(--line);background:#fff;
-    }
-    .governance-card strong{display:block;color:var(--navy-900);font-size:14px;margin-bottom:8px}
-    .governance-card p{margin:0;color:var(--muted);font-size:12px}
-    .disclosure{
-      margin-top:20px;padding:18px 20px;border-left:3px solid var(--gold-500);background:#f1ede4;color:#626a77;font-size:12px;
-    }
-
-    .insights{
-      background:
-        radial-gradient(circle at 92% 15%,rgba(202,164,95,.14),transparent 28%),
-        linear-gradient(135deg,#061321,#0c243e);
-      color:#fff;
-    }
-    .insights-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
-    .insights h2{
-      margin:15px 0 15px;font-family:"Playfair Display",Georgia,serif;font-size:clamp(39px,4vw,54px);font-weight:500;line-height:1.08;
-    }
-    .insights p{margin:0;color:#b6c3cf}
-    .instagram-box{
-      justify-self:end;width:min(100%,390px);padding:28px;border-radius:24px;
-      border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.035)
-    }
-    .instagram-box small{display:block;color:var(--gold-300);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
-    .instagram-box strong{display:block;font-size:25px;margin:8px 0 18px}
-
-    .faq-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:54px;align-items:start}
-    .faq-copy h2{
-      margin:15px 0 16px;color:var(--navy-900);font-family:"Playfair Display",Georgia,serif;
-      font-size:clamp(38px,4vw,52px);font-weight:500;line-height:1.08;
-    }
-    .faq-copy p{color:var(--muted)}
-    .faq-list{border-top:1px solid var(--line)}
-    .faq-item{border-bottom:1px solid var(--line)}
-    .faq-question{
-      width:100%;padding:21px 0;border:0;background:transparent;text-align:left;
-      display:flex;align-items:center;justify-content:space-between;gap:18px;color:var(--navy-900);font-weight:700;font-size:14px;
-    }
-    .faq-question span:last-child{font-size:21px;color:#9a783d;font-weight:400;transition:.2s}
-    .faq-answer{max-height:0;overflow:hidden;transition:max-height .35s var(--ease)}
-    .faq-answer p{padding:0 40px 20px 0;margin:0;color:var(--muted);font-size:13px}
-    .faq-item.open .faq-answer{max-height:220px}
-    .faq-item.open .faq-question span:last-child{transform:rotate(45deg)}
-
-    .contact{
-      background:#f7f7f5;
-    }
-    .contact-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:56px;align-items:start}
-    .contact-copy h2{
-      margin:15px 0 17px;color:var(--navy-900);font-family:"Playfair Display",Georgia,serif;
-      font-size:clamp(40px,4vw,55px);font-weight:500;line-height:1.08;
-    }
-    .contact-copy>p{color:var(--muted)}
-    .contact-list{margin-top:28px}
-    .contact-row{padding:16px 0;border-bottom:1px solid #dcddde}
-    .contact-row b{display:block;color:var(--navy-900);font-size:12px;margin-bottom:2px}
-    .contact-row span,.contact-row a{color:var(--muted);font-size:13px}
-    .form{
-      padding:30px;border:1px solid #e0e2e4;border-radius:24px;background:#fff;box-shadow:0 20px 60px rgba(6,19,33,.055)
-    }
-    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-    .field{display:grid;gap:7px}
-    .field.full{grid-column:1/-1}
-    .field label{font-size:11px;font-weight:800;color:#344153}
-    .field input,.field textarea,.field select{
-      width:100%;border:1px solid #dbe0e4;border-radius:13px;background:#fff;color:#182336;
-      padding:13px 14px;outline:none;transition:.18s;
-    }
-    .field input:focus,.field textarea:focus,.field select:focus{
-      border-color:#b58e4d;box-shadow:0 0 0 3px rgba(202,164,95,.10)
-    }
-    .field textarea{min-height:122px;resize:vertical}
-    .form-actions{margin-top:16px}
-    .btn-dark{width:100%;background:var(--navy-900);color:#fff}
-    .btn-dark:hover{background:#0b2a49}
-    .form-note{margin-top:10px;color:#888f98;font-size:10px;line-height:1.55}
-
-    footer{background:var(--navy-950);color:#96a5b4;padding:55px 0 27px}
-    .footer-grid{display:grid;grid-template-columns:1.3fr .7fr .7fr .7fr;gap:36px}
-    .footer-brand{max-width:400px}
-    .footer-brand-top{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-    .footer-brand-top img{width:34px}
-    .footer-brand-top strong{color:#fff;letter-spacing:.13em;font-size:12px}
-    .footer-brand p{font-size:12px}
-    .footer-title{margin-bottom:13px;color:#fff;font-size:11px;font-weight:800}
-    .footer-links{display:grid;gap:9px;font-size:12px}
-    .footer-links a:hover{color:#fff}
-    .footer-bottom{
-      margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.07);
-      display:flex;justify-content:space-between;gap:24px;align-items:flex-start;font-size:9.5px;line-height:1.6;
-    }
-    .footer-bottom p{margin:0;max-width:890px}
-
-    .mobile-cta{
-      display:none;position:fixed;z-index:70;left:14px;right:14px;bottom:14px;
-      min-height:50px;border-radius:999px;background:var(--gold-500);color:var(--navy-950);
-      align-items:center;justify-content:center;font-size:13px;font-weight:800;
-      box-shadow:0 12px 32px rgba(3,16,29,.22);
-    }
-
-    .reveal{opacity:0;transform:translateY(16px);transition:.68s var(--ease)}
-    .reveal.visible{opacity:1;transform:none}
-
-    @media(max-width:1020px){
-      .nav-links{
-        display:none;position:fixed;left:0;right:0;top:116px;bottom:0;
-        padding:32px 24px;background:rgba(6,19,33,.985);backdrop-filter:blur(18px);
-        flex-direction:column;align-items:flex-start;gap:4px;overflow:auto;
-      }
-      .nav-links.open{display:flex}
-      .nav-links>a:not(.nav-cta){width:100%;padding:16px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,.07)}
-      .nav-links>a:not(.nav-cta):after{display:none}
-      .nav-cta{margin-top:16px}
-      .menu-btn{display:block}
-      .hero-grid{grid-template-columns:1fr;gap:48px;min-height:auto}
-      .hero-brand{max-width:640px}
-      .authority-grid{grid-template-columns:1fr 1fr}
-      .authority:nth-child(2){border-right:0}
-      .authority:nth-child(-n+2){border-bottom:1px solid var(--line)}
-      .institutional-grid,.map-grid,.governance-grid,.contact-grid,.faq-grid{grid-template-columns:1fr}
-      .manifest,.solution-nav{position:relative;top:auto}
-      .solutions-layout{grid-template-columns:1fr}
-      .solution-nav{display:flex;overflow:auto;gap:8px;scrollbar-width:none}
-      .solution-nav::-webkit-scrollbar{display:none}
-      .solution-tab{min-width:215px}
-      .process-grid,.segments-grid{grid-template-columns:1fr 1fr}
-      .insights-grid{grid-template-columns:1fr}
-      .instagram-box{justify-self:start}
-      .footer-grid{grid-template-columns:1fr 1fr}
-      .footer-brand{grid-column:1/-1}
-    }
-
-    @media(max-width:680px){
-      .container{width:min(100% - 28px,var(--container))}
-      .announcement .container{justify-content:center;text-align:center;min-height:40px}
-      .announcement .right{display:none}
-      .nav{min-height:70px}
-      .nav-links{top:110px}
-      .brand-copy b{font-size:12px}
-      .brand-copy span{font-size:7.5px}
-      .hero-grid{padding:60px 0 66px}
-      .hero h1{font-size:48px}
-      .hero-copy>p{font-size:16px}
-      .hero-actions .btn{width:100%}
-      .hero-trust{display:grid;grid-template-columns:1fr 1fr;gap:13px}
-      .hero-brand{min-height:390px;padding:34px 24px;border-radius:26px}
-      .brand-lockup img{width:235px}
-      .brand-lockup h2{font-size:22px}
-      .brand-seal{width:70px;height:70px;font-size:7px;right:18px;bottom:17px}
-      .authority-grid{grid-template-columns:1fr}
-      .authority{border-right:0!important;border-bottom:1px solid var(--line)!important;padding-left:0}
-      .authority:last-child{border-bottom:0!important}
-      section{padding:78px 0}
-      .section-head h2{font-size:39px}
-      .institutional-grid{gap:30px}
-      .manifest{padding:30px}
-      .manifest blockquote{font-size:27px}
-      .pillars,.solution-points,.process-grid,.segments-grid,.governance-cards{grid-template-columns:1fr}
-      .solution-stage{min-height:590px;padding:31px 24px}
-      .solution-stage h3{font-size:37px}
-      .capital-flow{padding:20px}
-      .insights{padding-bottom:95px}
-      .instagram-box{width:100%}
-      .form{padding:22px}
-      .form-grid{grid-template-columns:1fr}
-      .field.full{grid-column:auto}
-      .footer-grid{grid-template-columns:1fr}
-      .footer-brand{grid-column:auto}
-      .footer-bottom{flex-direction:column;padding-bottom:60px}
-      .mobile-cta{display:flex}
-    }
-
-    @media(prefers-reduced-motion:reduce){
-      *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
-      .reveal{opacity:1;transform:none}
-    }
-  
-    ::selection{background:rgba(202,164,95,.28);color:var(--navy-950)}
-    :focus-visible{outline:2px solid var(--gold-500);outline-offset:4px}
-    .skip-link{
-      position:fixed;left:16px;top:12px;z-index:9999;transform:translateY(-150%);
-      background:#fff;color:var(--navy-950);padding:10px 14px;border-radius:10px;font-size:12px;font-weight:800;
-      box-shadow:0 10px 30px rgba(0,0,0,.18);transition:.2s
-    }
-    .skip-link:focus{transform:none}
-    .announcement{background:linear-gradient(90deg,#020b14,#061321 52%,#020b14)}
-    .announcement .container:after{content:"";width:42px;height:1px;background:linear-gradient(90deg,transparent,var(--gold-500))}
-    header{isolation:isolate}
-    .brand-mark{transition:.25s var(--ease)}
-    .brand:hover .brand-mark{transform:translateY(-1px);border-color:rgba(202,164,95,.55)}
-    .hero{min-height:min(820px,calc(100vh - 116px));display:flex;align-items:center}
-    .hero-copy{position:relative}
-    .hero-copy:after{
-      content:"";position:absolute;left:-45px;top:-35px;width:90px;height:90px;border-left:1px solid rgba(202,164,95,.16);
-      border-top:1px solid rgba(202,164,95,.16);pointer-events:none
-    }
-    .hero-brand{transform:perspective(1200px) rotateY(-1.4deg);transition:.5s var(--ease)}
-    .hero-brand:hover{transform:perspective(1200px) rotateY(0deg) translateY(-3px)}
-    .brand-seal{box-shadow:inset 0 0 0 6px rgba(255,255,255,.012)}
-    .authority-strip{position:relative;z-index:3}
-    .authority{transition:.2s var(--ease)}
-    .authority:hover{background:#fbfaf7}
-    .authority-icon{transition:.25s var(--ease)}
-    .authority:hover .authority-icon{background:var(--navy-900);color:var(--gold-300);transform:translateY(-2px)}
-    .section-head{position:relative}
-    .section-head:after{
-      content:"";display:block;width:54px;height:2px;margin-top:24px;
-      background:linear-gradient(90deg,var(--gold-500),transparent)
-    }
-    .section-head h2{max-width:760px}
-    .pillar,.segment,.governance-card{transition:.24s var(--ease)}
-    .pillar:hover,.segment:hover,.governance-card:hover{
-      transform:translateY(-4px);border-color:#d9cdb9;box-shadow:0 18px 45px rgba(3,16,29,.065)
-    }
-    .positioning{
-      padding:0;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)
-    }
-    .positioning-grid{
-      display:grid;grid-template-columns:1.1fr repeat(3,.63fr);align-items:stretch
-    }
-    .positioning-intro{
-      padding:44px 42px 44px 0;display:flex;flex-direction:column;justify-content:center
-    }
-    .positioning-intro small{
-      color:#9a783d;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase
-    }
-    .positioning-intro strong{
-      margin-top:12px;color:var(--navy-900);font-family:"Playfair Display",Georgia,serif;
-      font-size:27px;font-weight:500;line-height:1.24
-    }
-    .positioning-card{
-      min-height:170px;padding:34px 26px;border-left:1px solid var(--line);
-      display:flex;flex-direction:column;justify-content:center;background:rgba(255,255,255,.42)
-    }
-    .positioning-card b{color:var(--navy-900);font-size:13px;margin-bottom:7px}
-    .positioning-card span{color:var(--muted);font-size:12px;line-height:1.55}
-    .positioning-card i{
-      width:8px;height:8px;border-radius:50%;background:var(--gold-500);margin-bottom:18px;
-      box-shadow:0 0 0 6px rgba(202,164,95,.10)
-    }
-    .solutions-layout{gap:36px}
-    .solution-stage{border:1px solid rgba(255,255,255,.06)}
-    .capital-flow{box-shadow:0 24px 70px rgba(6,19,33,.07)}
-    .process-card{position:relative;overflow:hidden}
-    .process-card:after{
-      content:"";position:absolute;width:100px;height:100px;border-radius:50%;right:-50px;bottom:-50px;
-      background:radial-gradient(circle,rgba(202,164,95,.13),transparent 70%)
-    }
-    .insights{position:relative;overflow:hidden}
-    .insights:after{
-      content:"FORTELIS";position:absolute;right:-20px;bottom:-36px;
-      font-family:"Playfair Display",Georgia,serif;font-size:150px;letter-spacing:.08em;
-      color:rgba(255,255,255,.018);pointer-events:none
-    }
-    .faq-question{transition:.2s}
-    .faq-question:hover{color:#8c692f}
-    .contact{position:relative;overflow:hidden}
-    .contact:before{
-      content:"";position:absolute;left:-150px;bottom:-180px;width:440px;height:440px;border-radius:50%;
-      background:radial-gradient(circle,rgba(202,164,95,.09),transparent 68%);pointer-events:none
-    }
-    .form{position:relative;z-index:2}
-    .form:before{
-      content:"Atendimento institucional";display:block;margin-bottom:20px;padding-bottom:15px;
-      border-bottom:1px solid var(--line);color:var(--navy-900);font-size:11px;
-      letter-spacing:.13em;text-transform:uppercase;font-weight:800
-    }
-    .form-note{background:#f8f6f1;border-radius:10px;padding:10px 12px}
-    .footer-brand-top img{filter:drop-shadow(0 6px 13px rgba(0,0,0,.25))}
-    .footer-links a{transition:.2s}
-    .footer-links a:hover{transform:translateX(2px);color:var(--gold-300)}
-    .legal-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:16px;font-size:11px}
-    .legal-links a{color:#b2bfca}
-    .legal-links a:hover{color:#fff}
-    .company-legal{
-      margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07);
-      display:grid;gap:4px;color:#8192a3;font-size:10.5px;line-height:1.55
-    }
-    .company-legal strong{color:#c7d1db;font-weight:600}
-    .institutional-identity{
-      margin-top:28px;padding:19px 20px;border:1px solid var(--line);border-radius:16px;
-      background:#fff;display:grid;grid-template-columns:repeat(3,1fr);gap:16px
-    }
-    .identity-item small{
-      display:block;margin-bottom:4px;color:#9a783d;font-size:9px;font-weight:800;
-      letter-spacing:.12em;text-transform:uppercase
-    }
-    .identity-item strong{display:block;color:var(--navy-900);font-size:12px;line-height:1.45}
-    @media(max-width:680px){
-      .institutional-identity{grid-template-columns:1fr;gap:12px;padding:17px}
-    }
-    @media(max-width:1020px){
-      .positioning-grid{grid-template-columns:1fr 1fr}
-      .positioning-intro{grid-column:1/-1;padding:38px 0}
-      .positioning-card{border-top:1px solid var(--line)}
-      .positioning-card:nth-child(2),.positioning-card:nth-child(4){border-left:0}
-      .hero{min-height:auto}
-      .hero-brand{transform:none}
-    }
-    @media(max-width:680px){
-      .hero-copy:after{display:none}
-      .positioning-grid{grid-template-columns:1fr}
-      .positioning-intro{padding:34px 0}
-      .positioning-card{border-left:0;padding:26px 0;min-height:auto;background:transparent}
-      .positioning-card+ .positioning-card{border-top:1px solid var(--line)}
-      .announcement .container:after{display:none}
-    }
-
-  </style>
-<script type="application/ld+json">
+  <script type="application/ld+json">
   {
     "@context":"https://schema.org",
     "@type":"Organization",
@@ -682,40 +53,39 @@
       "addressRegion":"SP",
       "addressCountry":"BR"
     },
-    "description":"Securitização, crédito e estruturação financeira para empresas, investidores e parceiros."
+    "description":"Securitização, crédito e estruturação financeira para empresas, recebíveis, parceiros e operações estruturadas."
   }
   </script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <div class="announcement">
-    <div class="container">
-      <div><strong>FORTELIS CAPITAL</strong> · Segurança · Estratégia · Solidez</div>
-      <div class="right"><a href="https://instagram.com/forteliscapital" target="_blank" rel="noopener">@forteliscapital</a></div>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div><strong>FORTELIS CAPITAL S.A.</strong> · CNPJ 70.084.929/0001-21</div>
+      <div class="topbar-right">
+        <span>Guarulhos/SP</span><span class="topbar-dot"></span><span>Securitização de Créditos</span>
+      </div>
     </div>
   </div>
 
-  <header id="siteHeader">
+  <header class="site-header" id="siteHeader">
     <div class="container nav">
       <a class="brand" href="#inicio" aria-label="Fortelis Capital">
-        <div class="brand-mark"><img src="fortelis-mark.webp" alt=""></div>
-        <div class="brand-copy">
-          <b>FORTELIS CAPITAL</b>
-          <span>SECURITIZADORA</span>
-        </div>
+        <div class="brand-mark"><img src="fortelis-mark.webp" alt="Símbolo Fortelis Capital"></div>
+        <div class="brand-copy"><b>FORTELIS</b><span>CAPITAL</span></div>
       </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
 
       <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
         <a href="#institucional">Institucional</a>
         <a href="#solucoes">Soluções</a>
-        <a href="#estrutura">Estrutura</a>
         <a href="#como-atuamos">Como atuamos</a>
         <a href="#governanca">Governança</a>
         <a href="#faq">FAQ</a>
-        <a class="nav-cta" href="#contato">Fale com a Fortelis</a>
+        <a class="nav-cta" href="#contato">Apresentar uma operação <span>→</span></a>
       </nav>
-
-      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
     </div>
   </header>
 
@@ -724,285 +94,240 @@
       <div class="hero-orbit"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow">Securitização · Crédito · Estruturação Financeira</div>
-          <h1>Capital com estrutura.<br><em>Crescimento com estratégia.</em></h1>
-          <p>
-            A Fortelis Capital estrutura soluções financeiras para empresas que precisam transformar
-            recebíveis, ativos e oportunidades em capital — com análise, clareza e visão de longo prazo.
+          <div class="eyebrow reveal">Securitização · Crédito · Estruturação Financeira</div>
+          <h1 class="reveal reveal-delay-1">Capital com estrutura.<br><span>Crescimento com estratégia.</span></h1>
+          <p class="hero-lead reveal reveal-delay-2">
+            A Fortelis Capital conecta necessidades empresariais a estruturas de capital com análise,
+            disciplina e visão de longo prazo — transformando recebíveis, fluxos e oportunidades em
+            soluções financeiras mais aderentes ao negócio.
           </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#contato">Apresentar uma operação →</a>
-            <a class="btn btn-ghost" href="#solucoes">Conhecer soluções</a>
+          <div class="hero-actions reveal reveal-delay-3">
+            <a class="btn btn-primary" href="#solucoes">Conhecer nossas soluções <span>→</span></a>
+            <a class="btn btn-outline" href="#contato">Falar com a Fortelis <span>↗</span></a>
           </div>
-          <div class="hero-trust">
-            <div class="trust-point"><i></i>Análise individual</div>
-            <div class="trust-point"><i></i>Estruturas sob medida</div>
-            <div class="trust-point"><i></i>Relacionamento institucional</div>
+          <div class="hero-proof reveal reveal-delay-4">
+            <div class="proof-item"><i></i><span>Análise individual</span></div>
+            <div class="proof-item"><i></i><span>Estruturas sob medida</span></div>
+            <div class="proof-item"><i></i><span>Relacionamento institucional</span></div>
           </div>
         </div>
 
-        <div class="hero-brand" aria-label="Identidade Fortelis Capital">
-          <div class="brand-lockup">
-            <img src="fortelis-mark.webp" alt="Símbolo oficial da Fortelis Capital">
-            <h2>FORTELIS CAPITAL</h2>
-            <p>SECURITIZADORA</p>
+        <div class="hero-media" aria-label="Reunião executiva ilustrativa">
+          <img
+            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=84"
+            alt="Profissionais em reunião executiva, imagem institucional ilustrativa">
+          <div class="hero-badge">
+            <small>Fortelis Capital</small>
+            <strong>Estrutura antes da velocidade.</strong>
           </div>
-          <div class="brand-seal">Capital<br>Estrutura<br>Estratégia</div>
         </div>
       </div>
     </section>
 
-    <div class="authority-strip">
-      <div class="container authority-grid">
-        <div class="authority">
-          <div class="authority-icon">01</div>
-          <div><b>Visão financeira</b><span>Estruturas conectadas à realidade do negócio.</span></div>
+    <section class="credibility" aria-label="Pilares Fortelis">
+      <div class="container credibility-grid">
+        <div class="credibility-intro reveal"><strong>Uma atuação construída sobre critério e confiança.</strong></div>
+        <div class="credibility-item reveal reveal-delay-1">
+          <div class="credibility-icon">◇</div>
+          <div><b>Leitura da operação</b><span>Finalidade, fluxo e ativos compreendidos antes de qualquer estrutura.</span></div>
         </div>
-        <div class="authority">
-          <div class="authority-icon">02</div>
-          <div><b>Critério</b><span>Análise e enquadramento de cada operação.</span></div>
+        <div class="credibility-item reveal reveal-delay-2">
+          <div class="credibility-icon">≡</div>
+          <div><b>Estrutura adequada</b><span>Alternativas compatíveis com a realidade financeira do negócio.</span></div>
         </div>
-        <div class="authority">
-          <div class="authority-icon">03</div>
-          <div><b>Clareza</b><span>Comunicação objetiva em todas as etapas.</span></div>
-        </div>
-        <div class="authority">
-          <div class="authority-icon">04</div>
-          <div><b>Relacionamento</b><span>Visão institucional e compromisso de longo prazo.</span></div>
-        </div>
-      </div>
-    </div>
-
-
-    <section class="positioning" aria-label="Posicionamento Fortelis">
-      <div class="container positioning-grid">
-        <div class="positioning-intro">
-          <small>Nosso posicionamento</small>
-          <strong>Capital exige mais do que velocidade. Exige leitura, estrutura e responsabilidade.</strong>
-        </div>
-        <div class="positioning-card">
-          <i></i><b>Leitura da operação</b>
-          <span>Entendimento da finalidade, do fluxo e dos ativos envolvidos antes de qualquer proposta.</span>
-        </div>
-        <div class="positioning-card">
-          <i></i><b>Estrutura adequada</b>
-          <span>Alternativas construídas de acordo com a realidade da empresa e os critérios da operação.</span>
-        </div>
-        <div class="positioning-card">
-          <i></i><b>Relação institucional</b>
-          <span>Comunicação clara, disciplina na análise e visão de longo prazo em cada relacionamento.</span>
+        <div class="credibility-item reveal reveal-delay-3">
+          <div class="credibility-icon">◎</div>
+          <div><b>Visão de longo prazo</b><span>Relações institucionais com transparência e responsabilidade.</span></div>
         </div>
       </div>
     </section>
 
-    <section class="institutional" id="institucional">
+    <section class="section solutions" id="solucoes">
       <div class="container">
-        <div class="section-head reveal">
-          <div class="eyebrow">Fortelis Capital</div>
-          <h2>Uma casa financeira construída sobre análise, estrutura e confiança.</h2>
-          <p>
-            Atuamos conectando necessidades empresariais a soluções de capital, com abordagem consultiva,
-            criteriosa e orientada à sustentabilidade financeira da operação.
-          </p>
-        </div>
-
-        <div class="institutional-grid">
-          <aside class="manifest reveal">
-            <small>Nossa visão</small>
-            <blockquote>“Capital bem estruturado não é apenas recurso. É estratégia para a próxima decisão.”</blockquote>
-            <p>Fortelis Capital · Securitização e Estruturação Financeira</p>
-          </aside>
-
-          <div class="institutional-copy reveal">
-            <h3>Estrutura antes da velocidade</h3>
-            <p>
-              Cada oportunidade começa pelo entendimento da empresa, da finalidade do capital, dos fluxos
-              financeiros e dos recebíveis ou ativos envolvidos. A partir disso, buscamos construir a estrutura mais aderente ao cenário analisado.
-            </p>
-            <p>
-              Nosso posicionamento é institucional: disciplina na análise, clareza na comunicação e relacionamento
-              de longo prazo com empresas, investidores profissionais e parceiros estratégicos.
-            </p>
-
-            <div class="pillars">
-              <div class="pillar"><b>Segurança</b><span>Processos orientados por análise, documentação e enquadramento.</span></div>
-              <div class="pillar"><b>Estratégia</b><span>Estruturas alinhadas ao objetivo e ao fluxo financeiro do negócio.</span></div>
-              <div class="pillar"><b>Solidez</b><span>Decisões pensadas para sustentar relações consistentes.</span></div>
-              <div class="pillar"><b>Transparência</b><span>Comunicação objetiva sobre condições, etapas e responsabilidades.</span></div>
-            </div>
-            <div class="institutional-identity" aria-label="Dados institucionais da Fortelis Capital">
-              <div class="identity-item"><small>Razão social</small><strong>Fortelis Capital S.A.</strong></div>
-              <div class="identity-item"><small>CNPJ</small><strong>70.084.929/0001-21</strong></div>
-              <div class="identity-item"><small>Sede</small><strong>Guarulhos/SP</strong></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="solucoes">
-      <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head center reveal">
           <div class="eyebrow">Soluções</div>
           <h2>Estruturas financeiras para diferentes necessidades empresariais.</h2>
           <p>
-            Cada operação é avaliada individualmente. Selecione uma frente de atuação para entender como a Fortelis organiza a análise.
+            Cada oportunidade é analisada individualmente. A Fortelis organiza a necessidade,
+            os fluxos e os ativos envolvidos para avaliar a estrutura mais aderente ao cenário apresentado.
           </p>
         </div>
 
-        <div class="solutions-layout">
-          <div class="solution-nav reveal" role="tablist" aria-label="Soluções Fortelis">
-            <button class="solution-tab active" data-solution="securitizacao"><span>Securitização</span><small>01</small></button>
-            <button class="solution-tab" data-solution="credito"><span>Crédito empresarial</span><small>02</small></button>
-            <button class="solution-tab" data-solution="estrutura"><span>Estruturação financeira</span><small>03</small></button>
-            <button class="solution-tab" data-solution="recebiveis"><span>Recebíveis</span><small>04</small></button>
-            <button class="solution-tab" data-solution="giro"><span>Capital de giro</span><small>05</small></button>
-            <button class="solution-tab" data-solution="parcerias"><span>Parcerias estratégicas</span><small>06</small></button>
-          </div>
+        <div class="solutions-grid">
+          <article class="solution-card reveal">
+            <div class="solution-icon">▱</div>
+            <h3>Securitização</h3>
+            <p>Estruturas lastreadas em recebíveis e direitos creditórios elegíveis, conforme análise documental, financeira e jurídica.</p>
+            <a class="solution-link" href="#contato">Apresentar oportunidade <span>→</span></a>
+          </article>
 
-          <article class="solution-stage reveal" id="solutionStage">
-            <div class="solution-kicker" id="solutionKicker">01 · SECURITIZAÇÃO</div>
-            <h3 id="solutionTitle">Transformar direitos creditórios em uma estrutura de capital.</h3>
-            <p id="solutionText">
-              Estruturação de operações lastreadas em recebíveis e direitos creditórios elegíveis,
-              conforme análise da empresa, documentação, fluxo e características da operação.
-            </p>
-            <div class="solution-points" id="solutionPoints">
-              <div class="solution-point"><b>Origem</b><span>Entendimento dos recebíveis e do fluxo.</span></div>
-              <div class="solution-point"><b>Análise</b><span>Avaliação documental e financeira.</span></div>
-              <div class="solution-point"><b>Estrutura</b><span>Desenho compatível com a operação.</span></div>
-              <div class="solution-point"><b>Relacionamento</b><span>Acompanhamento institucional.</span></div>
-            </div>
-            <a class="btn btn-primary solution-action" href="#contato">Apresentar uma operação →</a>
+          <article class="solution-card reveal reveal-delay-1">
+            <div class="solution-icon">▥</div>
+            <h3>Crédito empresarial</h3>
+            <p>Alternativas para ciclo operacional, expansão e necessidades específicas, sempre sujeitas a análise e enquadramento.</p>
+            <a class="solution-link" href="#contato">Falar com a Fortelis <span>→</span></a>
+          </article>
+
+          <article class="solution-card reveal reveal-delay-2">
+            <div class="solution-icon">◫</div>
+            <h3>Recebíveis</h3>
+            <p>Avaliação de fluxos e recebíveis que possam sustentar estruturas de liquidez compatíveis com os critérios da operação.</p>
+            <a class="solution-link" href="#contato">Avaliar estrutura <span>→</span></a>
+          </article>
+
+          <article class="solution-card reveal reveal-delay-3">
+            <div class="solution-icon">↻</div>
+            <h3>Capital de giro</h3>
+            <p>Estruturas para apoiar o caixa e o ciclo financeiro do negócio, observando finalidade, capacidade e documentação.</p>
+            <a class="solution-link" href="#contato">Apresentar necessidade <span>→</span></a>
+          </article>
+
+          <article class="solution-card reveal reveal-delay-4">
+            <div class="solution-icon">∞</div>
+            <h3>Parcerias</h3>
+            <p>Relacionamento com originadores e parceiros estratégicos para identificação e desenvolvimento de oportunidades.</p>
+            <a class="solution-link" href="#contato">Construir parceria <span>→</span></a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="capital-map" id="estrutura">
-      <div class="container map-grid">
-        <div class="capital-flow reveal">
-          <div class="flow-row">
-            <div class="flow-num">01</div>
-            <div><h3>Necessidade ou ativo</h3><p>A empresa apresenta o objetivo, fluxo, contrato, recebíveis ou oportunidade.</p></div>
+    <section class="section process" id="como-atuamos">
+      <div class="container">
+        <div class="process-grid reveal">
+          <div class="process-media">
+            <img
+              src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1400&q=84"
+              alt="Análise financeira e documentos, imagem institucional ilustrativa">
+            <div class="process-media-copy">
+              <small>Método Fortelis</small>
+              <strong>Da necessidade à estrutura, com disciplina.</strong>
+            </div>
           </div>
-          <div class="flow-row">
-            <div class="flow-num">02</div>
-            <div><h3>Análise e enquadramento</h3><p>Avaliamos documentação, capacidade, características e aderência da operação.</p></div>
-          </div>
-          <div class="flow-row">
-            <div class="flow-num">03</div>
-            <div><h3>Estrutura financeira</h3><p>Organizamos a alternativa compatível com o cenário analisado.</p></div>
-          </div>
-          <div class="flow-row">
-            <div class="flow-num">04</div>
-            <div><h3>Capital e acompanhamento</h3><p>Com aprovação e formalização, a operação segue conforme sua estrutura específica.</p></div>
+
+          <div class="process-copy">
+            <div class="eyebrow">Como atuamos</div>
+            <h2>Uma decisão financeira começa por entender o que existe por trás dela.</h2>
+            <p>
+              Nosso processo organiza informação, risco, documentação e objetivo empresarial antes
+              de avançar para qualquer solução.
+            </p>
+
+            <div class="steps">
+              <div class="step">
+                <div class="step-num">01</div>
+                <div><h3>Entendimento</h3><p>Conhecemos a empresa, a finalidade do capital, o fluxo e o contexto da operação.</p></div>
+              </div>
+              <div class="step">
+                <div class="step-num">02</div>
+                <div><h3>Análise e enquadramento</h3><p>Avaliamos documentos, recebíveis, capacidade, características e critérios aplicáveis.</p></div>
+              </div>
+              <div class="step">
+                <div class="step-num">03</div>
+                <div><h3>Estruturação</h3><p>Organizamos a alternativa financeira compatível com o cenário e a oportunidade analisada.</p></div>
+              </div>
+              <div class="step">
+                <div class="step-num">04</div>
+                <div><h3>Formalização e relacionamento</h3><p>Com aprovação, a operação segue para formalização e acompanhamento conforme sua estrutura específica.</p></div>
+              </div>
+            </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="capital-copy reveal">
-          <div class="eyebrow">Capital estruturado</div>
-          <h2>O recurso é consequência de uma estrutura bem compreendida.</h2>
+    <section class="section institutional" id="institucional">
+      <div class="container institutional-grid">
+        <div class="institutional-media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1500&q=84"
+            alt="Aperto de mãos entre profissionais, imagem institucional ilustrativa">
+        </div>
+
+        <div class="institutional-copy reveal reveal-delay-1">
+          <div class="eyebrow">Fortelis Capital</div>
+          <h2>Uma securitizadora brasileira com visão de estruturação.</h2>
           <p>
-            Em vez de apresentar capital como produto genérico, a Fortelis parte da operação real.
-            Isso permite avaliar de forma mais responsável o que existe por trás da necessidade financeira.
+            A Fortelis Capital S.A. atua com securitização de créditos, crédito empresarial e
+            estruturação financeira, conectando necessidades empresariais a alternativas de capital
+            com análise criteriosa e comunicação objetiva.
           </p>
-          <div class="mini-list">
-            <div><i></i><span>Objetivo empresarial claramente identificado.</span></div>
-            <div><i></i><span>Fluxos e recebíveis analisados dentro do contexto.</span></div>
-            <div><i></i><span>Documentação e estrutura jurídica consideradas.</span></div>
-            <div><i></i><span>Condições dependentes de análise e aprovação.</span></div>
+          <p>
+            Nosso posicionamento é institucional: entender antes de propor, estruturar antes de acelerar
+            e construir relações com empresas, parceiros e participantes do mercado com visão de longo prazo.
+          </p>
+
+          <div class="values">
+            <div class="value"><b>Critério</b><span>Cada operação é tratada individualmente.</span></div>
+            <div class="value"><b>Transparência</b><span>Comunicação objetiva sobre etapas e condições.</span></div>
+            <div class="value"><b>Estratégia</b><span>Estruturas conectadas ao objetivo empresarial.</span></div>
+            <div class="value"><b>Relacionamento</b><span>Construção de confiança para além de uma operação.</span></div>
+          </div>
+
+          <div class="corporate-data">
+            <span><strong>Fortelis Capital S.A.</strong></span>
+            <span>CNPJ 70.084.929/0001-21</span>
+            <span>Guarulhos/SP</span>
+            <span>CNAE 6492100</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="process" id="como-atuamos">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="eyebrow">Como atuamos</div>
-          <h2>Da necessidade à estrutura, com método.</h2>
-          <p>Um fluxo simples de compreender e criterioso na execução.</p>
-        </div>
-
-        <div class="process-grid">
-          <div class="process-card reveal">
-            <div class="process-num">01</div><h3>Entendimento</h3>
-            <p>Conhecemos a empresa, o objetivo da operação e a dinâmica financeira do negócio.</p>
-          </div>
-          <div class="process-card reveal">
-            <div class="process-num">02</div><h3>Análise</h3>
-            <p>Avaliamos documentos, fluxos, recebíveis, capacidade e critérios de enquadramento.</p>
-          </div>
-          <div class="process-card reveal">
-            <div class="process-num">03</div><h3>Estruturação</h3>
-            <p>Construímos a alternativa financeira compatível com a necessidade identificada.</p>
-          </div>
-          <div class="process-card reveal">
-            <div class="process-num">04</div><h3>Relacionamento</h3>
-            <p>Acompanhamos a operação e mantemos contato para novas necessidades e oportunidades.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="publicos">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="eyebrow">Relacionamento</div>
-          <h2>Uma estrutura de confiança entre empresas, capital e parceiros.</h2>
-          <p>A Fortelis se posiciona como ponto de conexão entre participantes com interesses complementares.</p>
-        </div>
-
-        <div class="segments-grid">
-          <div class="segment reveal"><small>Empresas</small><h3>Capital para decisões relevantes.</h3><p>Liquidez, ciclo operacional, expansão e outras necessidades empresariais sujeitas à análise.</p></div>
-          <div class="segment reveal"><small>Recebíveis</small><h3>Ativos que podem sustentar estruturas.</h3><p>Operações baseadas em fluxos e direitos creditórios elegíveis, conforme documentação e avaliação.</p></div>
-          <div class="segment reveal"><small>Investidores</small><h3>Relacionamento institucional.</h3><p>Interação com participantes profissionais e qualificados, observados os requisitos aplicáveis.</p></div>
-          <div class="segment reveal"><small>Parceiros</small><h3>Originação com visão de longo prazo.</h3><p>Parcerias estratégicas para identificação e desenvolvimento de oportunidades.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="governance" id="governanca">
+    <section class="section governance" id="governanca">
       <div class="container governance-grid">
         <div class="governance-copy reveal">
           <div class="eyebrow">Governança e transparência</div>
           <h2>Profissionalismo também está no que não prometemos.</h2>
           <p>
-            Crédito, securitização e estruturação exigem critério. Por isso, a Fortelis evita promessas genéricas
-            de aprovação ou rentabilidade e prioriza análise real, documentação e compreensão da operação.
+            Securitização, crédito e estruturação exigem critério. Por isso, a Fortelis evita
+            promessas genéricas de aprovação ou rentabilidade e prioriza compreensão real da operação,
+            documentação e responsabilidade.
           </p>
-          <div class="disclosure">
-            As informações deste site são institucionais e não constituem oferta pública, recomendação de investimento,
-            promessa de rentabilidade ou concessão automática de crédito.
+
+          <div class="governance-points">
+            <div class="gov-point">
+              <div class="gov-icon">✓</div>
+              <div><b>Análise antes da aprovação</b><span>Operações dependem de avaliação, documentos, enquadramento e critérios aplicáveis.</span></div>
+            </div>
+            <div class="gov-point">
+              <div class="gov-icon">◇</div>
+              <div><b>Transparência na estrutura</b><span>Condições e responsabilidades precisam ser compreendidas antes da formalização.</span></div>
+            </div>
+            <div class="gov-point">
+              <div class="gov-icon">◎</div>
+              <div><b>Conformidade e documentação</b><span>Cada operação deve observar sua estrutura e o arcabouço aplicável.</span></div>
+            </div>
           </div>
         </div>
 
-        <div class="governance-cards reveal">
-          <div class="governance-card"><strong>Análise antes da aprovação</strong><p>Operações dependem de avaliação, documentos, enquadramento e critérios aplicáveis.</p></div>
-          <div class="governance-card"><strong>Transparência na estrutura</strong><p>Condições e responsabilidades devem ser compreendidas antes da formalização.</p></div>
-          <div class="governance-card"><strong>Relação de longo prazo</strong><p>Priorizamos consistência e qualidade de relacionamento em vez de promessas de curto prazo.</p></div>
-          <div class="governance-card"><strong>Conformidade</strong><p>Cada estrutura deve observar sua documentação e o arcabouço aplicável à operação.</p></div>
+        <div class="governance-media reveal reveal-delay-1">
+          <img
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=84"
+            alt="Edifício corporativo moderno, imagem institucional ilustrativa">
+          <div class="governance-seal">Fortelis Capital<br>estrutura · critério · confiança</div>
         </div>
       </div>
     </section>
 
-    <section class="insights">
-      <div class="container insights-grid">
-        <div class="reveal">
-          <div class="eyebrow">Fortelis nas redes</div>
-          <h2>Acompanhe nossa visão sobre capital e estrutura financeira.</h2>
-          <p>Conteúdo institucional, securitização, crédito, negócios e relacionamento com o mercado.</p>
+    <section class="section audience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Relacionamento</div>
+          <h2>Conectamos necessidades, ativos e relações de mercado.</h2>
+          <p>A Fortelis se posiciona como ponto de conexão entre participantes com interesses complementares.</p>
         </div>
-        <div class="instagram-box reveal">
-          <small>Instagram oficial</small>
-          <strong>@forteliscapital</strong>
-          <a class="btn btn-primary" href="https://instagram.com/forteliscapital" target="_blank" rel="noopener">Abrir Instagram →</a>
+
+        <div class="audience-grid">
+          <article class="audience-card reveal"><small>Empresas</small><h3>Capital para decisões relevantes.</h3><p>Liquidez, ciclo operacional, expansão e outras necessidades empresariais sujeitas à análise.</p></article>
+          <article class="audience-card reveal reveal-delay-1"><small>Recebíveis</small><h3>Ativos que podem sustentar estruturas.</h3><p>Operações baseadas em fluxos e direitos creditórios elegíveis, conforme documentação e avaliação.</p></article>
+          <article class="audience-card reveal reveal-delay-2"><small>Parceiros</small><h3>Originação com visão de longo prazo.</h3><p>Parcerias estratégicas para identificação, qualificação e desenvolvimento de oportunidades.</p></article>
+          <article class="audience-card reveal reveal-delay-3"><small>Mercado</small><h3>Relacionamento institucional.</h3><p>Interação responsável com participantes do mercado, observados os requisitos aplicáveis a cada estrutura.</p></article>
         </div>
       </div>
     </section>
 
-    <section id="faq">
+    <section class="section faq" id="faq">
       <div class="container faq-grid">
         <div class="faq-copy reveal">
           <div class="eyebrow">Perguntas frequentes</div>
@@ -1010,191 +335,130 @@
           <p>Algumas respostas rápidas para tornar o primeiro contato mais objetivo.</p>
         </div>
 
-        <div class="faq-list reveal">
+        <div class="faq-list reveal reveal-delay-1">
           <div class="faq-item open">
-            <button class="faq-question"><span>O que a Fortelis Capital faz?</span><span>+</span></button>
-            <div class="faq-answer"><p>A Fortelis atua com securitização, crédito e estruturação financeira, avaliando necessidades e operações empresariais para construir alternativas de capital compatíveis com cada caso.</p></div>
+            <button class="faq-question" type="button"><span>O que a Fortelis Capital faz?</span><span class="plus">+</span></button>
+            <div class="faq-answer"><p>A Fortelis atua com securitização de créditos, crédito empresarial e estruturação financeira, avaliando necessidades e oportunidades para construir alternativas compatíveis com cada caso.</p></div>
           </div>
           <div class="faq-item">
-            <button class="faq-question"><span>Toda solicitação é aprovada?</span><span>+</span></button>
-            <div class="faq-answer"><p>Não. Toda operação depende de análise, documentação, critérios internos, enquadramento e condições específicas.</p></div>
+            <button class="faq-question" type="button"><span>Toda solicitação é aprovada?</span><span class="plus">+</span></button>
+            <div class="faq-answer"><p>Não. Toda operação depende de análise, documentação, critérios internos, enquadramento, aprovação e condições específicas.</p></div>
           </div>
           <div class="faq-item">
-            <button class="faq-question"><span>Que informações ajudam na análise inicial?</span><span>+</span></button>
-            <div class="faq-answer"><p>Objetivo do capital, dados da empresa, valor pretendido, fluxo financeiro, tipo de recebível ou ativo envolvido e uma descrição clara da operação ajudam a tornar o primeiro contato mais produtivo.</p></div>
+            <button class="faq-question" type="button"><span>Que informações ajudam na análise inicial?</span><span class="plus">+</span></button>
+            <div class="faq-answer"><p>Objetivo do capital, dados da empresa, valor pretendido, fluxo financeiro, tipo de recebível ou ativo envolvido e uma descrição clara da necessidade ajudam a tornar o primeiro contato mais produtivo.</p></div>
           </div>
           <div class="faq-item">
-            <button class="faq-question"><span>A Fortelis trabalha com parceiros e originadores?</span><span>+</span></button>
+            <button class="faq-question" type="button"><span>A Fortelis trabalha com parceiros e originadores?</span><span class="plus">+</span></button>
             <div class="faq-answer"><p>Sim. O relacionamento com parceiros estratégicos faz parte do posicionamento institucional da Fortelis, sempre sujeito aos critérios de cada oportunidade.</p></div>
           </div>
           <div class="faq-item">
-            <button class="faq-question"><span>Como iniciar uma conversa?</span><span>+</span></button>
-            <div class="faq-answer"><p>Você pode preencher o formulário abaixo ou falar diretamente com a Fortelis pelo Instagram oficial @forteliscapital.</p></div>
+            <button class="faq-question" type="button"><span>Como iniciar uma conversa?</span><span class="plus">+</span></button>
+            <div class="faq-answer"><p>Você pode usar o formulário abaixo para organizar as informações iniciais e seguir para o Instagram oficial @forteliscapital.</p></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="contact" id="contato">
+    <section class="section contact" id="contato">
       <div class="container contact-grid">
         <div class="contact-copy reveal">
           <div class="eyebrow">Apresente sua operação</div>
-          <h2>Comece com as informações essenciais.</h2>
+          <h2>Vamos entender a próxima oportunidade?</h2>
           <p>
-            Organize os dados essenciais da operação e siga para o canal oficial da Fortelis.
-            As informações são processadas localmente no navegador e não ficam armazenadas neste site.
+            Compartilhe as informações essenciais da necessidade. O formulário organiza o resumo localmente
+            e direciona você ao canal público oficial da Fortelis.
           </p>
-          <div class="contact-list">
-            <div class="contact-row"><b>Instagram oficial</b><a href="https://instagram.com/forteliscapital" target="_blank" rel="noopener">@forteliscapital</a></div>
-            <div class="contact-row"><b>Atuação</b><span>Securitização · Crédito · Estruturação Financeira</span></div>
-            <div class="contact-row"><b>Relacionamento</b><span>Empresas · Investidores profissionais · Parceiros</span></div>
-            <div class="contact-row"><b>Dados institucionais</b><span>Fortelis Capital S.A. · CNPJ 70.084.929/0001-21 · Guarulhos/SP</span></div>
+          <div class="contact-info">
+            <div><i></i><span>Instagram oficial: @forteliscapital</span></div>
+            <div><i></i><span>Fortelis Capital S.A. · CNPJ 70.084.929/0001-21</span></div>
+            <div><i></i><span>Guarulhos/SP · Securitização de Créditos</span></div>
           </div>
         </div>
 
-        <form class="form reveal" id="leadForm">
+        <form class="form reveal reveal-delay-1" id="leadForm">
+          <div class="form-kicker">Atendimento institucional</div>
           <div class="form-grid">
             <div class="field"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" required placeholder="Seu nome"></div>
             <div class="field"><label for="empresa">Empresa</label><input id="empresa" name="empresa" autocomplete="organization" required placeholder="Nome da empresa"></div>
             <div class="field"><label for="telefone">Telefone / WhatsApp</label><input id="telefone" name="telefone" autocomplete="tel" inputmode="tel" placeholder="(11) 99999-9999"></div>
             <div class="field">
               <label for="interesse">Interesse</label>
-              <select id="interesse">
+              <select id="interesse" name="interesse">
                 <option>Securitização</option>
                 <option>Crédito empresarial</option>
-                <option>Antecipação de recebíveis</option>
-                <option>Estruturação financeira</option>
+                <option>Recebíveis</option>
                 <option>Capital de giro</option>
                 <option>Parceria estratégica</option>
                 <option>Outro</option>
               </select>
             </div>
             <div class="field full"><label for="valor">Valor aproximado da operação</label><input id="valor" name="valor" inputmode="decimal" placeholder="Ex.: R$ 500.000"></div>
-            <div class="field full"><label for="mensagem">Resumo da necessidade</label><textarea id="mensagem" name="mensagem" placeholder="Explique brevemente a finalidade, o fluxo ou o recebível envolvido."></textarea></div>
+            <div class="field full"><label for="mensagem">Resumo da necessidade</label><textarea id="mensagem" name="mensagem" placeholder="Explique brevemente a finalidade, fluxo ou recebível envolvido."></textarea></div>
           </div>
-          <div class="form-actions"><button class="btn btn-dark" type="submit">Copiar resumo e falar no Instagram →</button></div>
-          <div class="form-note">Ao continuar, o resumo é copiado localmente para facilitar seu contato com o perfil oficial @forteliscapital. Nenhum dado é armazenado neste site.</div>
+          <div class="form-actions">
+            <button class="btn btn-dark" type="submit">Copiar resumo e falar no Instagram <span>→</span></button>
+            <div class="form-note">As informações são processadas localmente e não são armazenadas neste site.</div>
+          </div>
         </form>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="footer-brand-top"><img src="fortelis-mark.webp" alt=""><strong>FORTELIS CAPITAL</strong></div>
-          <p>Securitização · Crédito · Estruturação Financeira</p>
-          <p>Capital com estrutura. Crescimento com estratégia.</p>
-          <div class="legal-links">
-            <a href="privacidade.html">Privacidade</a>
-            <a href="termos.html">Termos de uso</a>
-          </div>
-          <div class="company-legal">
-            <strong>Fortelis Capital S.A. · CNPJ 70.084.929/0001-21</strong>
-            <span>Guarulhos/SP · Atividade principal: Securitização de Créditos · CNAE 6492100</span>
-          </div>
-        </div>
-        <div>
-          <div class="footer-title">Institucional</div>
-          <div class="footer-links">
-            <a href="#institucional">Fortelis Capital</a>
-            <a href="#como-atuamos">Como atuamos</a>
-            <a href="#governanca">Governança</a>
-          </div>
-        </div>
-        <div>
-          <div class="footer-title">Soluções</div>
-          <div class="footer-links">
-            <a href="#solucoes">Securitização</a>
-            <a href="#solucoes">Crédito</a>
-            <a href="#solucoes">Estruturação</a>
-          </div>
-        </div>
-        <div>
-          <div class="footer-title">Canais</div>
-          <div class="footer-links">
-            <a href="#contato">Contato</a>
-            <a href="https://instagram.com/forteliscapital" target="_blank" rel="noopener">@forteliscapital</a>
-            <a href="privacidade.html">Privacidade</a>
-          </div>
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <div class="footer-brand-top"><img src="fortelis-mark.webp" alt=""><strong>FORTELIS CAPITAL</strong></div>
+        <p>Securitização, crédito e estruturação financeira com análise, clareza e visão de longo prazo.</p>
+        <div class="footer-company">
+          <strong>Fortelis Capital S.A. · CNPJ 70.084.929/0001-21</strong>
+          <span>Guarulhos/SP · Atividade principal: Securitização de Créditos · CNAE 6492100</span>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <p>
-          As informações apresentadas possuem caráter exclusivamente institucional e não constituem oferta pública,
-          recomendação de investimento, promessa de rentabilidade ou concessão automática de crédito.
-          Toda operação está sujeita à análise, documentação, enquadramento, formalização e legislação aplicável.
-        </p>
-        <span>© 2026 Fortelis Capital</span>
+      <div>
+        <div class="footer-title">Institucional</div>
+        <div class="footer-links">
+          <a href="#institucional">Fortelis Capital</a>
+          <a href="#como-atuamos">Como atuamos</a>
+          <a href="#governanca">Governança</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-title">Soluções</div>
+        <div class="footer-links">
+          <a href="#solucoes">Securitização</a>
+          <a href="#solucoes">Crédito empresarial</a>
+          <a href="#solucoes">Recebíveis</a>
+          <a href="#solucoes">Capital de giro</a>
+          <a href="#solucoes">Parcerias</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-title">Canais</div>
+        <div class="footer-links">
+          <a href="#contato">Apresentar uma operação</a>
+          <a href="https://instagram.com/forteliscapital" target="_blank" rel="noopener">@forteliscapital</a>
+          <a href="privacidade.html">Política de Privacidade</a>
+          <a href="termos.html">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 Fortelis Capital. Todos os direitos reservados.</span>
+      <div class="footer-legal">
+        <a href="privacidade.html">Privacidade</a>
+        <a href="termos.html">Termos de uso</a>
       </div>
     </div>
   </footer>
 
   <a class="mobile-cta" href="#contato">Apresentar uma operação →</a>
 
-  <script>
-    const header = document.getElementById('siteHeader');
-    const menuBtn = document.getElementById('menuBtn');
-    const navLinks = document.getElementById('navLinks');
-
-    window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 8));
-
-    function closeMenu(){
-      navLinks.classList.remove('open');
-      document.body.classList.remove('menu-open');
-      menuBtn.setAttribute('aria-expanded','false');
-      menuBtn.textContent = '☰';
-    }
-    menuBtn.addEventListener('click', () => {
-      const open = navLinks.classList.toggle('open');
-      document.body.classList.toggle('menu-open', open);
-      menuBtn.setAttribute('aria-expanded', String(open));
-      menuBtn.textContent = open ? '×' : '☰';
-    });
-    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('visible'); });
-    }, {threshold:.10});
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-    const solutionData = {
-      securitizacao:{
-        kicker:'01 · SECURITIZAÇÃO',
-        title:'Transformar direitos creditórios em uma estrutura de capital.',
-        text:'Estruturação de operações lastreadas em recebíveis e direitos creditórios elegíveis, conforme análise da empresa, documentação, fluxo e características da operação.',
-        points:[['Origem','Entendimento dos recebíveis e do fluxo.'],['Análise','Avaliação documental e financeira.'],['Estrutura','Desenho compatível com a operação.'],['Relacionamento','Acompanhamento institucional.']]
-      },
-      credito:{
-        kicker:'02 · CRÉDITO EMPRESARIAL',
-        title:'Capital para necessidades reais do negócio.',
-        text:'Alternativas para caixa, ciclos operacionais, expansão e oportunidades empresariais, sempre sujeitas à análise de crédito, documentação e enquadramento.',
-        points:[['Finalidade','Entendimento claro do uso do recurso.'],['Capacidade','Leitura do fluxo e contexto financeiro.'],['Critério','Avaliação individual da operação.'],['Condições','Definidas conforme aprovação e estrutura.']]
-      },
-      estrutura:{
-        kicker:'03 · ESTRUTURAÇÃO FINANCEIRA',
-        title:'Organizar capital, fluxo e ativos em uma solução coerente.',
-        text:'A estruturação financeira parte do problema real e organiza elementos da operação para avaliar alternativas mais aderentes ao objetivo empresarial.',
-        points:[['Diagnóstico','Mapeamento da necessidade.'],['Fluxo','Entendimento da dinâmica financeira.'],['Desenho','Construção da estrutura possível.'],['Formalização','Etapas definidas conforme a operação.']]
-      },
-      recebiveis:{
-        kicker:'04 · RECEBÍVEIS',
-        title:'Antecipar liquidez a partir de fluxos elegíveis.',
-        text:'Recebíveis podem servir de base para estruturas de liquidez quando possuem características, documentação e risco compatíveis com os critérios da operação.',
-        points:[['Recebível','Identificação do ativo e origem.'],['Prazo','Leitura de vencimentos e fluxo.'],['Documentos','Validação das informações necessárias.'],['Liquidez','Possibilidade definida após análise.']]
-      },
-      giro:{
-        kicker:'05 · CAPITAL DE GIRO',
-        title:'Estruturas para apoiar o ciclo operacional.',
-        text:'Capital de giro estruturado para necessidades empresariais específicas, observando o ciclo financeiro, finalidade, capacidade e critérios da análise.',
-        points:[['Ciclo','Compreensão da necessidade operacional.'],['Caixa','Leitura do impacto financeiro.'],['Estrutura','Alternativa compatível com o cenário.'],['Acompanhamento','Relacionamento após a formalização.']]
-      },
-      parcerias:{
-        kicker:'06 · PARCERIAS ESTRATÉGICAS',
-        title:'Originação com critério e visão de longo prazo.',
-        text:'Relacionamento com parceiros estratégicos para identificação e desenvolvimento de oportunidades, respeitando critérios, responsabilidades e estrutura de cada operação.',
-        points:[['Originação','Identificação de oportunidades.'],['Qualificação','Informações iniciais organizadas.'],['Análise','Avaliação da aderência da operação.'],['Relacionamento','Construção de parceria institucional.']]
-      }
-    };
+  <script src="fortelis.js" defer></script>
+</body>
+</html>
