@@ -18,16 +18,6 @@ menuBtn.addEventListener('click',()=>{
 });
 navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
 
-const observer=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target);
-    }
-  });
-},{threshold:.10,rootMargin:'0px 0px -24px'});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-
 document.querySelectorAll('.faq-item').forEach(item=>{
   const btn=item.querySelector('.faq-question');
   const answer=item.querySelector('.faq-answer');
