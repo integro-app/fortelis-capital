@@ -1,56 +1,18 @@
-const header=document.getElementById('siteHeader');
-const menuBtn=document.getElementById('menuBtn');
-const navLinks=document.getElementById('navLinks');
 
-window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>10),{passive:true});
-
-function closeMenu(){
-  navLinks.classList.remove('open');
-  document.body.classList.remove('menu-open');
-  menuBtn.setAttribute('aria-expanded','false');
-  menuBtn.textContent='Menu';
-}
-menuBtn.addEventListener('click',()=>{
-  const open=navLinks.classList.toggle('open');
-  document.body.classList.toggle('menu-open',open);
-  menuBtn.setAttribute('aria-expanded',String(open));
-  menuBtn.textContent=open?'Fechar':'Menu';
-});
-navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
-
-document.querySelectorAll('.faq-item').forEach(item=>{
-  const btn=item.querySelector('.faq-question');
-  const answer=item.querySelector('.faq-answer');
-  btn.addEventListener('click',()=>{
-    const open=item.classList.contains('open');
-    document.querySelectorAll('.faq-item.open').forEach(other=>{
-      if(other!==item){
-        other.classList.remove('open');
-        other.querySelector('.faq-answer').style.maxHeight=null;
-      }
-    });
-    item.classList.toggle('open',!open);
-    answer.style.maxHeight=open?null:answer.scrollHeight+'px';
-  });
-});
-const first=document.querySelector('.faq-item.open .faq-answer');
-if(first) first.style.maxHeight=first.scrollHeight+'px';
-
-const form=document.getElementById('leadForm');
-form.addEventListener('submit',async e=>{
-  e.preventDefault();
-  const resumo=[
-    'Olá, Fortelis Capital.','','Gostaria de apresentar uma oportunidade/operação:',
-    'Nome: '+document.getElementById('nome').value.trim(),
-    'Empresa: '+document.getElementById('empresa').value.trim(),
-    document.getElementById('telefone').value.trim()?'Telefone: '+document.getElementById('telefone').value.trim():'',
-    'Interesse: '+document.getElementById('interesse').value,
-    document.getElementById('valor').value.trim()?'Valor aproximado: '+document.getElementById('valor').value.trim():'',
-    document.getElementById('mensagem').value.trim()?'Resumo: '+document.getElementById('mensagem').value.trim():''
-  ].filter(Boolean).join('\n');
-  try{await navigator.clipboard.writeText(resumo)}catch(err){
-    const tmp=document.createElement('textarea');tmp.value=resumo;document.body.appendChild(tmp);tmp.select();document.execCommand('copy');tmp.remove();
-  }
-  window.open('https://instagram.com/forteliscapital','_blank','noopener');
-  const b=form.querySelector('button[type="submit"]');const old=b.textContent;b.textContent='Resumo copiado ✓';setTimeout(()=>b.textContent=old,2200);
-});
+(function(){
+  var header=document.getElementById('siteHeader'),menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks'),lastY=window.scrollY;
+  function closeMenu(){if(!navLinks||!menuBtn)return;navLinks.classList.remove('open');document.body.classList.remove('menu-open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='Menu'}
+  if(menuBtn&&navLinks){menuBtn.addEventListener('click',function(){var open=navLinks.classList.toggle('open');document.body.classList.toggle('menu-open',open);menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'Fechar':'Menu'});navLinks.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu)});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu()})}
+  window.addEventListener('scroll',function(){var y=window.scrollY;if(header){header.classList.toggle('scrolled',y>12);if(y>180&&y>lastY+8&&!document.body.classList.contains('menu-open'))header.classList.add('header-hidden');else if(y<lastY-5||y<180)header.classList.remove('header-hidden')}lastY=y},{passive:true});
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver'in window){var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}})},{threshold:.10,rootMargin:'0px 0px -30px'});document.querySelectorAll('.reveal').forEach(function(el){observer.observe(el)})}else document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('is-visible')});
+  document.querySelectorAll('.faq-item').forEach(function(item){var btn=item.querySelector('.faq-question'),answer=item.querySelector('.faq-answer');if(!btn||!answer)return;btn.addEventListener('click',function(){var open=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(function(other){if(other!==item){other.classList.remove('open');var oa=other.querySelector('.faq-answer');if(oa)oa.style.maxHeight=null}});item.classList.toggle('open',!open);answer.style.maxHeight=open?null:answer.scrollHeight+'px';btn.setAttribute('aria-expanded',String(!open))})});var firstFaq=document.querySelector('.faq-item.open .faq-answer');if(firstFaq)firstFaq.style.maxHeight=firstFaq.scrollHeight+'px';
+  function digits(v){return(v||'').replace(/\D/g,'')}function maskPhone(value){var d=digits(value).slice(0,11);if(d.length<=10)return d.replace(/^(\d{0,2})(\d{0,4})(\d{0,4}).*/,function(_,a,b,c){return(a?'('+a:'')+(a.length===2?') ':'')+b+(c?'-'+c:'')});return d.replace(/^(\d{0,2})(\d{0,5})(\d{0,4}).*/,function(_,a,b,c){return(a?'('+a:'')+(a.length===2?') ':'')+b+(c?'-'+c:'')})}
+  function maskDoc(value){var d=digits(value).slice(0,14);if(d.length<=11)return d.replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d{1,2})$/,'$1-$2');return d.replace(/^(\d{2})(\d)/,'$1.$2').replace(/^(\d{2})\.(\d{3})(\d)/,'$1.$2.$3').replace(/\.(\d{3})(\d)/,'.$1/$2').replace(/(\d{4})(\d{1,2})$/,'$1-$2')}
+  function maskMoney(value){var d=digits(value);if(!d)return'';return(Number(d)/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}function allEqual(d){return/^(\d)\1+$/.test(d)}
+  function validCPF(value){var d=digits(value);if(d.length!==11||allEqual(d))return false;var sum=0,i,check;for(i=0;i<9;i++)sum+=Number(d[i])*(10-i);check=(sum*10)%11;if(check===10)check=0;if(check!==Number(d[9]))return false;sum=0;for(i=0;i<10;i++)sum+=Number(d[i])*(11-i);check=(sum*10)%11;if(check===10)check=0;return check===Number(d[10])}
+  function validCNPJ(value){var d=digits(value);if(d.length!==14||allEqual(d))return false;function calc(len){var w=len===12?[5,4,3,2,9,8,7,6,5,4,3,2]:[6,5,4,3,2,9,8,7,6,5,4,3,2];var sum=w.reduce(function(a,x,i){return a+Number(d[i])*x},0);var r=sum%11;return r<2?0:11-r}return calc(12)===Number(d[12])&&calc(13)===Number(d[13])}
+  var phone=document.getElementById('telefone'),doc=document.getElementById('documento'),amount=document.getElementById('valor');if(phone)phone.addEventListener('input',function(e){e.target.value=maskPhone(e.target.value)});if(doc)doc.addEventListener('input',function(e){e.target.value=maskDoc(e.target.value)});if(amount)amount.addEventListener('input',function(e){e.target.value=maskMoney(e.target.value)});
+  var form=document.getElementById('leadForm');if(!form)return;var openedAt=Date.now();
+  function setError(id,message){var el=document.getElementById(id),error=document.querySelector('[data-error-for="'+id+'"]');if(el)el.setAttribute('aria-invalid',message?'true':'false');if(error)error.textContent=message||''}function showStatus(message,error){var status=document.getElementById('formStatus');if(!status)return;status.textContent=message;status.classList.toggle('error',!!error);status.classList.add('show')}
+  form.addEventListener('submit',async function(e){e.preventDefault();var honeypot=document.getElementById('website');if(honeypot&&honeypot.value)return;var values={nome:(document.getElementById('nome')||{}).value||'',empresa:(document.getElementById('empresa')||{}).value||'',documento:(document.getElementById('documento')||{}).value||'',email:(document.getElementById('email')||{}).value||'',telefone:(document.getElementById('telefone')||{}).value||'',interesse:(document.getElementById('interesse')||{}).value||'',valor:(document.getElementById('valor')||{}).value||'',mensagem:(document.getElementById('mensagem')||{}).value||''};Object.keys(values).forEach(function(k){values[k]=String(values[k]).trim();setError(k,'')});var ok=true;if(values.nome.length<3){setError('nome','Informe seu nome.');ok=false}if(values.empresa.length<2){setError('empresa','Informe a empresa.');ok=false}if(values.documento&&!(validCPF(values.documento)||validCNPJ(values.documento))){setError('documento','CPF/CNPJ inválido.');ok=false}if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(values.email)){setError('email','Informe um e-mail válido.');ok=false}if([10,11].indexOf(digits(values.telefone).length)===-1){setError('telefone','Informe um WhatsApp válido com DDD.');ok=false}if(!values.interesse){setError('interesse','Selecione uma solução.');ok=false}if(values.mensagem.length<10){setError('mensagem','Conte brevemente sua necessidade.');ok=false}var privacy=document.getElementById('privacidade');if(!privacy||!privacy.checked){showStatus('Para continuar, confirme a ciência da Política de Privacidade.',true);ok=false}if(!ok){showStatus('Revise os campos destacados antes de continuar.',true);var bad=form.querySelector('[aria-invalid="true"]');if(bad)bad.focus();return}if(Date.now()-openedAt<1800){showStatus('Revise os dados e tente novamente em alguns segundos.',true);return}var last=Number(localStorage.getItem('fortelisContactLast')||0);if(Date.now()-last<10000){showStatus('Aguarde alguns segundos antes de preparar uma nova solicitação.',true);return}var summary=['Olá, Fortelis Capital.','','Gostaria de apresentar uma oportunidade:','Nome: '+values.nome,'Empresa: '+values.empresa,values.documento?'CPF/CNPJ: '+values.documento:'','E-mail: '+values.email,'WhatsApp: '+values.telefone,'Solução de interesse: '+values.interesse,values.valor?'Valor aproximado: '+values.valor:'','Mensagem: '+values.mensagem].filter(Boolean).join('\n');var preview=document.getElementById('formPreview'),previewText=document.getElementById('formPreviewText');if(preview&&previewText){previewText.textContent=summary;preview.classList.add('show')}var copied=false;try{await navigator.clipboard.writeText(summary);copied=true}catch(err){var tmp=document.createElement('textarea');tmp.value=summary;document.body.appendChild(tmp);tmp.select();copied=document.execCommand('copy');tmp.remove()}localStorage.setItem('fortelisContactLast',String(Date.now()));showStatus(copied?'Resumo preparado e copiado. O atendimento será concluído quando você enviar a mensagem no Instagram oficial da Fortelis.':'Resumo preparado abaixo. Copie a mensagem e envie pelo Instagram oficial da Fortelis.',false);window.open('https://instagram.com/forteliscapital','_blank','noopener,noreferrer')});
+})();

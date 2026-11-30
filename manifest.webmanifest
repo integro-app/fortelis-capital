@@ -1,15 +1,1 @@
-{
-  "name": "Fortelis Capital",
-  "short_name": "Fortelis",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#061321",
-  "theme_color": "#061321",
-  "icons": [
-    {
-      "src": "favicon.webp",
-      "sizes": "256x256",
-      "type": "image/webp"
-    }
-  ]
-}
+{"name":"Fortelis Capital","short_name":"Fortelis","start_url":"/","scope":"/","display":"standalone","background_color":"#04111d","theme_color":"#04111d","description":"Site institucional da Fortelis Capital S.A.","icons":[{"src":"favicon.webp","sizes":"256x256","type":"image/webp"}]}
