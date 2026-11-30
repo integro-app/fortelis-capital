@@ -630,6 +630,23 @@
     .legal-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:16px;font-size:11px}
     .legal-links a{color:#b2bfca}
     .legal-links a:hover{color:#fff}
+    .company-legal{
+      margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07);
+      display:grid;gap:4px;color:#8192a3;font-size:10.5px;line-height:1.55
+    }
+    .company-legal strong{color:#c7d1db;font-weight:600}
+    .institutional-identity{
+      margin-top:28px;padding:19px 20px;border:1px solid var(--line);border-radius:16px;
+      background:#fff;display:grid;grid-template-columns:repeat(3,1fr);gap:16px
+    }
+    .identity-item small{
+      display:block;margin-bottom:4px;color:#9a783d;font-size:9px;font-weight:800;
+      letter-spacing:.12em;text-transform:uppercase
+    }
+    .identity-item strong{display:block;color:var(--navy-900);font-size:12px;line-height:1.45}
+    @media(max-width:680px){
+      .institutional-identity{grid-template-columns:1fr;gap:12px;padding:17px}
+    }
     @media(max-width:1020px){
       .positioning-grid{grid-template-columns:1fr 1fr}
       .positioning-intro{grid-column:1/-1;padding:38px 0}
@@ -653,9 +670,18 @@
     "@context":"https://schema.org",
     "@type":"Organization",
     "name":"Fortelis Capital",
+    "legalName":"Fortelis Capital S.A.",
+    "taxID":"70.084.929/0001-21",
+    "foundingDate":"2026-11-09",
     "url":"https://forteliscapital.com/",
     "logo":"https://forteliscapital.com/fortelis-mark.webp",
     "sameAs":["https://instagram.com/forteliscapital"],
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"Guarulhos",
+      "addressRegion":"SP",
+      "addressCountry":"BR"
+    },
     "description":"Securitização, crédito e estruturação financeira para empresas, investidores e parceiros."
   }
   </script>
@@ -803,6 +829,11 @@
               <div class="pillar"><b>Estratégia</b><span>Estruturas alinhadas ao objetivo e ao fluxo financeiro do negócio.</span></div>
               <div class="pillar"><b>Solidez</b><span>Decisões pensadas para sustentar relações consistentes.</span></div>
               <div class="pillar"><b>Transparência</b><span>Comunicação objetiva sobre condições, etapas e responsabilidades.</span></div>
+            </div>
+            <div class="institutional-identity" aria-label="Dados institucionais da Fortelis Capital">
+              <div class="identity-item"><small>Razão social</small><strong>Fortelis Capital S.A.</strong></div>
+              <div class="identity-item"><small>CNPJ</small><strong>70.084.929/0001-21</strong></div>
+              <div class="identity-item"><small>Sede</small><strong>Guarulhos/SP</strong></div>
             </div>
           </div>
         </div>
@@ -1017,6 +1048,7 @@
             <div class="contact-row"><b>Instagram oficial</b><a href="https://instagram.com/forteliscapital" target="_blank" rel="noopener">@forteliscapital</a></div>
             <div class="contact-row"><b>Atuação</b><span>Securitização · Crédito · Estruturação Financeira</span></div>
             <div class="contact-row"><b>Relacionamento</b><span>Empresas · Investidores profissionais · Parceiros</span></div>
+            <div class="contact-row"><b>Dados institucionais</b><span>Fortelis Capital S.A. · CNPJ 70.084.929/0001-21 · Guarulhos/SP</span></div>
           </div>
         </div>
 
@@ -1057,6 +1089,10 @@
           <div class="legal-links">
             <a href="privacidade.html">Privacidade</a>
             <a href="termos.html">Termos de uso</a>
+          </div>
+          <div class="company-legal">
+            <strong>Fortelis Capital S.A. · CNPJ 70.084.929/0001-21</strong>
+            <span>Guarulhos/SP · Atividade principal: Securitização de Créditos · CNAE 6492100</span>
           </div>
         </div>
         <div>
