@@ -8,7 +8,7 @@
   --ink:#111c28;
   --muted:#66717c;
   --line:#e1ddd5;
-  --container:1320px;
+  --container:1500px;
   --ease:cubic-bezier(.22,.8,.22,1)
 }
 *{box-sizing:border-box}
@@ -152,6 +152,95 @@ footer{background:#051524;color:#8fa1b0;border-top:1px solid rgba(255,255,255,.0
 .footer-links a:hover{color:#fff}
 .footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid rgba(255,255,255,.08);font-size:7.5px;color:#687c8c}
 .mobile-contact{display:none}
+
+
+/* Desktop calibration — designed for 100% zoom on 1366–1920px displays */
+@media(min-width:1200px){
+  .container{width:min(var(--container),calc(100% - 72px))}
+  .nav{height:80px}
+  .brand-symbol{width:48px;height:52px}
+  .brand-name strong{font-size:19px}
+  .brand-name small{font-size:8px}
+  .nav-links{gap:30px;font-size:12px}
+  .nav-links>a{padding:30px 0 28px}
+  .nav-action{padding:12px 18px!important}
+
+  .eyebrow{font-size:11px;letter-spacing:.15em}
+  .button{min-height:50px;padding:0 22px;font-size:12px}
+
+  .hero-shell{grid-template-columns:.94fr 1.06fr;min-height:600px}
+  .hero-copy{padding:78px 68px 66px 0}
+  .hero h1{font-size:clamp(54px,3.8vw,68px);line-height:1.09}
+  .hero-copy>p{max-width:650px;font-size:16px;line-height:1.72}
+  .hero-actions{margin-top:29px}
+  .hero-rule{margin:38px 0 22px}
+  .hero-points{gap:24px}
+  .hero-points strong{font-size:12px}
+  .hero-points span{font-size:11px;line-height:1.5}
+  .hero-media{min-height:600px;margin-right:calc((100vw - min(var(--container),calc(100vw - 72px)))/-2)}
+  .hero-caption{width:205px}
+  .hero-caption span{font-size:9px}
+  .hero-caption strong{font-size:17px}
+
+  .services{padding:72px 0 80px}
+  .services-heading{margin-bottom:38px}
+  .services-heading h2{font-size:42px}
+  .service-cards{gap:17px}
+  .service-card{min-height:275px;padding:28px 24px 24px}
+  .service-icon{font-size:28px;margin-bottom:18px}
+  .service-card h3{font-size:22px;margin-bottom:12px}
+  .service-card p{font-size:13px;line-height:1.62}
+  .card-arrow{width:36px;height:28px;margin-top:20px;font-size:14px}
+
+  .process{min-height:480px}
+  .process-inner{width:min(760px,calc(100% - 80px))}
+  .process-inner h2{font-size:40px}
+  .process-inner>p{font-size:14px;line-height:1.7}
+  .process-flow{gap:16px;margin-top:38px}
+  .process-flow span{width:34px;height:34px;font-size:10px}
+  .process-flow strong{font-size:12px}
+  .process-flow small{font-size:10px;line-height:1.45}
+  .process-flow>div:not(:last-child):after{top:29px;font-size:24px}
+
+  .governance-shell{min-height:430px}
+  .governance-copy{padding:68px 68px 62px 0}
+  .governance-copy h2{font-size:42px}
+  .governance-copy p{font-size:14px;line-height:1.7}
+  .governance-media{margin-right:calc((100vw - min(var(--container),calc(100vw - 72px)))/-2)}
+  .governance-mark{width:88px;height:88px}
+  .governance-mark img{width:58px;height:58px}
+
+  .institutional{padding:72px 0 78px}
+  .institutional-grid{gap:64px}
+  .institutional-photo{height:410px}
+  .institutional-copy h2{font-size:39px}
+  .institutional-copy>p{font-size:14px;line-height:1.72}
+  .institutional-points{gap:22px;margin-top:28px;padding-top:24px}
+  .institutional-points strong{font-size:12px}
+  .institutional-points span{font-size:11px;line-height:1.5}
+  .corporate-line{font-size:11px;margin-top:24px}
+
+  .faq-contact{padding:70px 0 76px}
+  .faq-contact-grid{gap:68px}
+  .faq-panel{padding-right:48px}
+  .faq-panel h2,.contact-head h2{font-size:36px}
+  .panel-lead,.contact-head p{font-size:13px;line-height:1.6}
+  .faq-list{margin-top:26px}
+  .faq-question{padding:17px 0;font-size:13px}
+  .faq-answer p{font-size:12px;line-height:1.65;padding-bottom:16px}
+  .contact-head{margin-bottom:24px}
+  .contact-form{padding:28px;border-radius:12px}
+  .form-row{gap:18px}
+  .contact-form label{gap:7px;margin-bottom:16px;font-size:10px}
+  .contact-form input,.contact-form select,.contact-form textarea{padding:11px 12px;font-size:13px}
+  .form-bottom small{font-size:10px;line-height:1.5}
+
+  .footer-main{gap:60px;padding:46px 0 34px}
+  .footer-brand>p{font-size:11px}
+  .footer-title{font-size:10px}
+  .footer-links{gap:8px;font-size:11px}
+  .footer-bottom{padding:17px 0;font-size:10px}
+}
 
 /* Responsive */
 @media(max-width:1120px){
