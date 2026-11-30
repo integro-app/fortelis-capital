@@ -29,7 +29,7 @@ body{
   margin:0;
   color:var(--ink);
   background:#fff;
-  font-family:"Manrope",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-family:"Inter",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   line-height:1.6;
   -webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility;
@@ -42,7 +42,7 @@ button{cursor:pointer}
 ::selection{background:rgba(207,167,92,.28);color:var(--navy-950)}
 :focus-visible{outline:2px solid var(--gold-500);outline-offset:4px}
 .container{width:min(var(--container),calc(100% - 44px));margin:0 auto}
-.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.serif{font-family:"Libre Baskerville",Georgia,serif}
 .eyebrow{
   display:inline-flex;align-items:center;gap:10px;
   color:var(--gold-600);font-size:10px;line-height:1;
@@ -161,8 +161,8 @@ button{cursor:pointer}
 }
 .hero h1{
   margin:19px 0 22px;max-width:720px;
-  font-family:"Cormorant Garamond",Georgia,serif;
-  font-size:clamp(55px,6vw,82px);font-weight:600;line-height:.98;letter-spacing:-.035em
+  font-family:"Libre Baskerville",Georgia,serif;
+  font-size:clamp(50px,5.5vw,74px);font-weight:400;line-height:1.04;letter-spacing:-.025em
 }
 .hero h1 span{color:var(--gold-400)}
 .hero-lead{max-width:650px;margin:0 0 32px;color:#c3d0dc;font-size:16px;line-height:1.78}
@@ -189,7 +189,7 @@ button{cursor:pointer}
   background:rgba(3,16,29,.64);backdrop-filter:blur(12px);box-shadow:0 18px 50px rgba(0,0,0,.20)
 }
 .hero-badge small{display:block;color:var(--gold-300);font-size:8px;letter-spacing:.16em;text-transform:uppercase}
-.hero-badge strong{display:block;margin-top:6px;font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;line-height:1.1}
+.hero-badge strong{display:block;margin-top:6px;font-family:"Libre Baskerville",Georgia,serif;font-size:20px;line-height:1.1}
 
 /* Credibility strip */
 .credibility{background:#fff;border-bottom:1px solid var(--line)}
@@ -197,7 +197,7 @@ button{cursor:pointer}
 .credibility-intro,.credibility-item{display:flex;align-items:center}
 .credibility-intro{padding-right:30px}
 .credibility-intro strong{
-  font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;line-height:1.1;color:var(--navy-900)
+  font-family:"Libre Baskerville",Georgia,serif;font-size:22px;line-height:1.25;color:var(--navy-900)
 }
 .credibility-item{padding:20px 28px;border-left:1px solid var(--line);gap:14px}
 .credibility-icon{
@@ -213,8 +213,8 @@ button{cursor:pointer}
 .section-head.center{text-align:center;margin-left:auto;margin-right:auto}
 .section-head.center .eyebrow{justify-content:center}
 .section-head h2{
-  margin:14px 0 15px;font-family:"Cormorant Garamond",Georgia,serif;
-  font-size:clamp(42px,4.6vw,60px);font-weight:600;line-height:1.02;letter-spacing:-.025em;color:var(--navy-900)
+  margin:14px 0 15px;font-family:"Libre Baskerville",Georgia,serif;
+  font-size:clamp(38px,4.2vw,54px);font-weight:400;line-height:1.10;letter-spacing:-.02em;color:var(--navy-900)
 }
 .section-head p{margin:0;color:var(--muted);font-size:15px;line-height:1.75}
 .section-head:after{
@@ -240,7 +240,7 @@ button{cursor:pointer}
 }
 .solution-card:hover .solution-icon{background:var(--navy-900);color:var(--gold-300)}
 .solution-card h3{
-  margin:0 0 11px;color:var(--navy-900);font-family:"Cormorant Garamond",Georgia,serif;font-size:27px;line-height:1.04
+  margin:0 0 11px;color:var(--navy-900);font-family:"Libre Baskerville",Georgia,serif;font-size:23px;line-height:1.12
 }
 .solution-card p{margin:0 0 22px;color:var(--muted);font-size:12px;line-height:1.65}
 .solution-link{margin-top:auto;display:inline-flex;align-items:center;gap:8px;color:#946b31;font-size:11px;font-weight:800}
@@ -257,11 +257,11 @@ button{cursor:pointer}
   position:absolute;left:30px;right:30px;bottom:28px;z-index:2;color:#fff
 }
 .process-media-copy small{color:var(--gold-300);font-size:9px;text-transform:uppercase;letter-spacing:.17em}
-.process-media-copy strong{display:block;margin-top:8px;font-family:"Cormorant Garamond",Georgia,serif;font-size:32px;line-height:1.05}
+.process-media-copy strong{display:block;margin-top:8px;font-family:"Libre Baskerville",Georgia,serif;font-size:27px;line-height:1.14}
 .process-copy{padding:58px 56px;background:#fff}
 .process-copy h2{
   margin:14px 0 14px;color:var(--navy-900);
-  font-family:"Cormorant Garamond",Georgia,serif;font-size:48px;line-height:1.04
+  font-family:"Libre Baskerville",Georgia,serif;font-size:43px;line-height:1.10
 }
 .process-copy>p{color:var(--muted);font-size:14px}
 .steps{margin-top:30px;display:grid;gap:0}
@@ -283,8 +283,8 @@ button{cursor:pointer}
   content:"";position:absolute;left:-20px;top:-20px;width:120px;height:120px;border-left:1px solid var(--gold-500);border-top:1px solid var(--gold-500)
 }
 .institutional-copy h2{
-  margin:14px 0 17px;color:var(--navy-900);font-family:"Cormorant Garamond",Georgia,serif;
-  font-size:clamp(42px,4.5vw,58px);line-height:1.02;font-weight:600
+  margin:14px 0 17px;color:var(--navy-900);font-family:"Libre Baskerville",Georgia,serif;
+  font-size:clamp(39px,4.1vw,52px);line-height:1.10;font-weight:400
 }
 .institutional-copy>p{color:var(--muted);font-size:14px;line-height:1.75}
 .values{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -307,12 +307,12 @@ button{cursor:pointer}
 }
 .governance:after{
   content:"FORTELIS";position:absolute;right:-40px;bottom:-62px;
-  font-family:"Cormorant Garamond",Georgia,serif;font-size:190px;letter-spacing:.05em;
+  font-family:"Libre Baskerville",Georgia,serif;font-size:160px;letter-spacing:.04em;
   color:rgba(255,255,255,.018);pointer-events:none
 }
 .governance-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:54px;align-items:center;position:relative;z-index:2}
 .governance-copy h2{
-  margin:14px 0 16px;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(43px,4.6vw,58px);line-height:1.02
+  margin:14px 0 16px;font-family:"Libre Baskerville",Georgia,serif;font-size:clamp(39px,4.2vw,52px);line-height:1.10
 }
 .governance-copy>p{color:#b2c0cc;font-size:14px}
 .governance-points{margin-top:27px;display:grid;gap:12px}
@@ -344,14 +344,14 @@ button{cursor:pointer}
 }
 .audience-card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(3,16,29,.07);border-color:#d9cbae}
 .audience-card small{color:#946b31;font-size:9px;letter-spacing:.15em;text-transform:uppercase;font-weight:800}
-.audience-card h3{margin:13px 0 8px;font-family:"Cormorant Garamond",Georgia,serif;font-size:27px;color:var(--navy-900);line-height:1.05}
+.audience-card h3{margin:13px 0 8px;font-family:"Libre Baskerville",Georgia,serif;font-size:23px;color:var(--navy-900);line-height:1.12}
 .audience-card p{margin:0;color:var(--muted);font-size:11px;line-height:1.6}
 
 /* FAQ */
 .faq{background:var(--paper)}
 .faq-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px;align-items:start}
 .faq-copy h2{
-  margin:14px 0 15px;font-family:"Cormorant Garamond",Georgia,serif;color:var(--navy-900);font-size:50px;line-height:1.02
+  margin:14px 0 15px;font-family:"Libre Baskerville",Georgia,serif;color:var(--navy-900);font-size:44px;line-height:1.10
 }
 .faq-copy p{color:var(--muted);font-size:14px}
 .faq-list{border-top:1px solid var(--line)}
@@ -375,7 +375,7 @@ button{cursor:pointer}
 }
 .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center;position:relative;z-index:2}
 .contact-copy h2{
-  margin:14px 0 15px;font-family:"Cormorant Garamond",Georgia,serif;font-size:54px;line-height:1.02
+  margin:14px 0 15px;font-family:"Libre Baskerville",Georgia,serif;font-size:47px;line-height:1.10
 }
 .contact-copy>p{color:#b4c2cf;font-size:14px}
 .contact-info{margin-top:26px;display:grid;gap:10px}
@@ -404,7 +404,7 @@ footer{background:#020c15;color:#96a6b5;border-top:1px solid rgba(255,255,255,.0
 .footer-main{padding:62px 0 42px;display:grid;grid-template-columns:1.4fr repeat(3,.8fr);gap:48px}
 .footer-brand-top{display:flex;align-items:center;gap:13px;color:#fff}
 .footer-brand-top img{width:46px;height:46px;object-fit:contain}
-.footer-brand-top strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:27px;letter-spacing:.08em}
+.footer-brand-top strong{font-family:"Libre Baskerville",Georgia,serif;font-size:24px;letter-spacing:.06em}
 .footer-brand p{max-width:310px;margin:15px 0 0;font-size:11px;color:#8fa0af}
 .footer-company{margin-top:21px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07);display:grid;gap:4px;font-size:9px;color:#718393}
 .footer-company strong{color:#b6c2cc;font-weight:600}
@@ -474,7 +474,7 @@ footer{background:#020c15;color:#96a6b5;border-top:1px solid rgba(255,255,255,.0
   .brand-mark{width:39px;height:39px}
   .brand-copy b{font-size:12px}
   .hero-copy{padding:58px 0 46px}
-  .hero h1{font-size:50px}
+  .hero h1{font-size:43px}
   .hero-lead{font-size:14px}
   .hero-actions{display:grid}
   .hero-actions .btn{width:100%}
@@ -485,14 +485,14 @@ footer{background:#020c15;color:#96a6b5;border-top:1px solid rgba(255,255,255,.0
   .credibility-intro{padding:0 0 18px}
   .credibility-item{border-left:0;padding:16px 0}
   .section{padding:78px 0}
-  .section-head h2{font-size:43px}
+  .section-head h2{font-size:38px}
   .solutions-grid{grid-template-columns:1fr}
   .solution-card{min-height:auto}
   .process-copy{padding:34px 23px}
-  .process-copy h2{font-size:42px}
+  .process-copy h2{font-size:38px}
   .process-media{min-height:345px}
   .institutional-grid{gap:40px}
-  .institutional-copy h2,.governance-copy h2,.faq-copy h2,.contact-copy h2{font-size:43px}
+  .institutional-copy h2,.governance-copy h2,.faq-copy h2,.contact-copy h2{font-size:38px}
   .values{grid-template-columns:1fr}
   .audience-grid{grid-template-columns:1fr}
   .governance-grid{gap:38px}
